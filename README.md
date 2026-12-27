@@ -4,7 +4,7 @@
 
 sentix scrapes 10 days of social posts about 5 HKEX and 5 KRX stocks with Apify, adds recent news from Exa, scores every post in Cantonese, Chinese, Korean and English, lines each post up with the exchange's closing bell, and forecasts the close of the next trading session (n+1). It then tests itself with a walk-forward backtest and saves every live forecast so it can be scored later.
 
-**Live report:** https://saket207.github.io/sentix/
+**Live report:** https://saket207.github.io/sentix/ · **Demo video (54 s):** https://saket207.github.io/sentix/sentix-demo.mp4
 
 ![sentix report](docs/preview.png)
 
