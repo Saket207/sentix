@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sentix — HK & Korea crowd sentiment → next-day price</title>
+<meta name="description" content="Social sentiment from LIHKG, Naver, Telegram and news, aligned to HKEX and KRX price bars, with an out-of-sample next-session forecast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090b; --panel:#111114; --panel-2:#16161a; --line:#232329; --line-2:#2e2e36;
+  --text:#f4f4f5; --muted:#a1a1aa; --dim:#71717a;
+  --accent:#d9f99d; --accent-ink:#0b0f02;
+  --up:#4ade80; --down:#fb7185; --flat:#a1a1aa;
+  --series:#93c5fd;
+  --r:14px;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;opacity:.35;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+a{color:inherit}
+.wrap{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px;text-decoration:none}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--accent);display:grid;place-items:center;color:var(--accent-ink);font-style:normal;font-size:13px}
+.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--text)}
+.pill{margin-left:auto;font:500 12px var(--mono);color:var(--muted);border:1px solid var(--line-2);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pill b{color:var(--accent);font-weight:500}
+
+/* hero */
+.hero{padding:88px 0 40px;text-align:center}
+.badge{display:inline-flex;gap:8px;align-items:center;font:500 12px var(--mono);color:var(--muted);border:1px solid var(--line-2);background:var(--panel);padding:6px 12px;border-radius:999px}
+.badge span{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-.045em;margin:22px auto 18px;max-width:900px;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{max-width:640px;margin:0 auto;color:var(--muted);font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:48px 0 0}
+.stat{background:var(--panel);padding:20px 22px;text-align:left}
+.stat .k{font:500 12px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.stat .v{font:600 30px var(--mono);letter-spacing:-.03em;margin-top:6px}
+.stat .s{font-size:13px;color:var(--muted)}
+
+section{padding:56px 0 8px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+h2{font-size:28px;letter-spacing:-.03em;margin:0}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px;max-width:640px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line-2);border-radius:10px;padding:3px}
+.seg button{all:unset;cursor:pointer;padding:8px 14px;border-radius:7px;font:500 13px var(--sans);color:var(--muted);min-height:20px}
+.seg button[aria-pressed=true]{background:var(--text);color:#000}
+
+/* table */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--dim);text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tbody tr{cursor:pointer;transition:background .15s}
+.tbl tbody tr:hover{background:var(--panel-2)}
+.num{text-align:right}
+.tk{font-weight:600}.tk small{display:block;color:var(--dim);font:400 12px var(--mono)}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--flat)}
+.dir{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);padding:4px 9px;border-radius:999px;border:1px solid var(--line-2);white-space:nowrap}
+.dir.up{border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.08)}
+.dir.down{border-color:rgba(251,113,133,.35);background:rgba(251,113,133,.08)}
+.mbar{display:flex;align-items:center;gap:10px;min-width:120px}
+.mbar i{height:6px;border-radius:3px;background:var(--series);display:block}
+.div{position:relative;width:110px;height:8px;background:var(--line);border-radius:4px}
+.div::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--dim)}
+.div i{position:absolute;top:0;bottom:0;border-radius:4px}
+.tbl-wrap{overflow-x:auto}
+
+/* grid of charts */
+.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:16px}
+.chart-card{padding:18px 18px 10px}
+.chart-card h3{margin:0;font-size:15px}
+.chart-card p{margin:4px 0 8px;color:var(--dim);font-size:13px}
+svg text{font-family:var(--mono);font-size:11px;fill:var(--dim)}
+.tip{position:fixed;pointer-events:none;z-index:50;background:#000;border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;font:12px/1.45 var(--mono);color:var(--text);opacity:0;transition:opacity .12s;max-width:280px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+
+/* detail */
+.detail{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:16px}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.kv div{background:var(--panel-2);padding:12px 14px}
+.kv span{display:block;font:500 11px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+.kv b{font:600 18px var(--mono)}
+.lvl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lvl span{font:500 12px var(--mono);padding:5px 9px;border-radius:8px;border:1px solid var(--line-2)}
+.posts{display:flex;flex-direction:column;gap:10px;max-height:440px;overflow:auto;padding-right:4px}
+.post{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--panel-2);font-size:13px}
+.post .m{display:flex;gap:8px;align-items:center;font:500 11px var(--mono);color:var(--dim);margin-bottom:4px;flex-wrap:wrap}
+.post a{color:var(--muted);text-decoration:none}.post a:hover{color:var(--text)}
+.src{padding:2px 7px;border-radius:6px;background:var(--line);color:var(--text)}
+.why{color:var(--dim);font:11px var(--mono);margin-top:4px}
+.pos-card{padding:16px;border-radius:12px;border:1px solid var(--line-2);background:linear-gradient(180deg,var(--panel-2),var(--panel))}
+.pos-card .side{font:700 22px var(--mono)}
+
+/* tickers mini cards */
+.minis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.mini{all:unset;cursor:pointer;display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;transition:border-color .15s,transform .15s}
+.mini:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.mini[aria-pressed=true]{border-color:var(--accent)}
+.mini .n{font-weight:600;font-size:14px}.mini .c{font:12px var(--mono);color:var(--dim)}
+.mini .p{font:600 18px var(--mono);margin-top:6px}
+
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.method .card{padding:20px}
+.method h3{margin:0 0 6px;font-size:16px}
+.method p,.method li{color:var(--muted);font-size:14px}
+.method ul{padding-left:18px;margin:8px 0 0}
+code{font:12.5px var(--mono);background:var(--panel-2);border:1px solid var(--line);padding:1px 6px;border-radius:6px;color:var(--text)}
+.note{border:1px dashed var(--line-2);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:14px;margin-top:16px}
+footer{padding:64px 0 48px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);margin-top:72px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:900px){
+  .links{display:none}.stats{grid-template-columns:repeat(2,1fr)}
+  .grid2,.detail,.method{grid-template-columns:1fr}.minis{grid-template-columns:repeat(2,1fr)}
+  .kv{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>s</i>sentix</a>
+  <div class="links"><a href="#rank">Rankings</a><a href="#ticker">Ticker</a><a href="#backtest">Backtest</a><a href="#method">Method</a></div>
+  <div class="pill" id="gen">loading…</div>
+</div></nav>
+
+<main class="wrap" id="top">
+  <header class="hero reveal">
+    <div class="badge"><span></span>HKEX · KRX · LIHKG · Naver · Telegram · Exa news</div>
+    <h1>What the retail crowd says today, <em>priced for tomorrow.</em></h1>
+    <p class="lede">sentix scrapes 10 days of social chatter on 10 Hong Kong and Korean stocks, scores it in Cantonese, Korean and English, lines every post up with the exchange's closing bell, and forecasts the next session's close — then checks itself out of sample.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <section id="rank" class="reveal">
+    <div class="sh">
+      <div><h2>Rankings</h2><p class="sub">Sorted by social mentions, then sentiment score. Score = 70% engagement-weighted social sentiment + 30% news stance, from −1 to +1.</p></div>
+      <div class="seg" role="group" aria-label="Exchange" id="exseg"></div>
+    </div>
+    <div class="card tbl-wrap"><table class="tbl" id="tbl">
+      <thead><tr><th>#</th><th>Ticker</th><th class="num">Price</th><th class="num">1D</th><th>Mentions</th><th>Sentiment</th><th>Direction</th><th>Crowd</th><th class="num">n+1 forecast</th><th>Position</th></tr></thead>
+      <tbody></tbody></table></div>
+    <div class="grid2">
+      <div class="card chart-card"><h3>Mentions vs sentiment</h3><p>Each dot is a ticker. Right = more bullish, up = louder (log scale). Hover for numbers.</p><div id="scatter"></div></div>
+      <div class="card chart-card"><h3>Source mix</h3><p>Posts per ticker by source.</p><div id="mix"></div></div>
+    </div>
+  </section>
+
+  <section id="ticker" class="reveal">
+    <div class="sh"><div><h2>Ticker deep-dive</h2><p class="sub">Price with support / resistance, the n+1 forecast, daily crowd activity, the loudest posts and the latest news.</p></div></div>
+    <div class="minis" id="minis"></div>
+    <div class="detail" id="detail"></div>
+  </section>
+
+  <section id="backtest" class="reveal">
+    <div class="sh"><div><h2>Does it work? Out-of-sample check</h2><p class="sub">Walk-forward: every forecast below was made using only data available before that day's outcome. All three models are scored on exactly the same rows.</p></div></div>
+    <div class="grid2">
+      <div class="card tbl-wrap"><table class="tbl" id="bt"><thead><tr><th>Model</th><th class="num">Forecasts</th><th class="num">MAE</th><th class="num">RMSE</th><th class="num">Direction hit</th></tr></thead><tbody></tbody></table></div>
+      <div class="card chart-card"><h3>Forecast error per day</h3><p>Mean absolute error of the predicted close, by test day. Lower is better.</p><div id="errchart"></div></div>
+    </div>
+    <div class="note" id="btnote"></div>
+  </section>
+
+  <section id="method" class="reveal">
+    <div class="sh"><div><h2>How it works</h2></div></div>
+    <div class="method">
+      <div class="card"><h3>1 · Ingest</h3><p>Apify actors scrape two social sources per exchange; a free direct reader of the same public pages tops up thin results. Exa returns the last 10 days of news with a one-word stance.</p><ul id="srcs"></ul></div>
+      <div class="card"><h3>2 · Score & align</h3><p>Lexicon scoring in Cantonese, Chinese, Korean and English, with negation. Posts are weighted by views, likes, replies and channel followers. A post counts toward the first session whose <b>close</b> is after it — no look-ahead.</p></div>
+      <div class="card"><h3>3 · Forecast & check</h3><p>Ridge regression on returns, RSI, MA gap, volume plus sentiment, mention spikes and news. Compared with a random walk and a price-only model in a walk-forward test. Every live forecast is saved; <code>python -m sentix check</code> scores it after the close.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Generated by <code>python -m sentix run</code>. Not investment advice — a 10-day sentiment window is a small sample. <span id="foot"></span></div></footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="data.js"></script>
+<script>
+(() => {
+const D = window.SENTIX;
+const $ = s => document.querySelector(s);
+const tip = $("#tip");
+if (!D) { $("#gen").textContent = "no data — run python -m sentix run"; return; }
+let EX = D.exchanges[0].key, SEL = null;
+const exOf = k => D.exchanges.find(e => e.key === k);
+const fmt = (v, d = 2) => v == null || isNaN(v) ? "—" : Number(v).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const pct = (v, d = 2) => v == null ? "—" : (v > 0 ? "+" : "") + (v * 100).toFixed(d) + "%";
+const cls = v => v > 0.0005 ? "up" : v < -0.0005 ? "down" : "flat";
+const arrow = v => v > 0.0005 ? "▲" : v < -0.0005 ? "▼" : "■";
+const dcls = d => d === "Bullish" ? "up" : d === "Bearish" ? "down" : "flat";
+const darrow = d => d === "Bullish" ? "▲" : d === "Bearish" ? "▼" : "■";
+const pdp = c => c === "KRW" ? 0 : 2;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(e.clientX + 14, innerWidth - 300); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; };
+const hideTip = () => tip.style.opacity = 0;
+
+// header + stats
+const allT = D.exchanges.flatMap(e => e.tickers);
+const posts = allT.reduce((a, t) => a + t.mentions, 0);
+const sc = D.backtest.scores || [];
+const best = sc.find(s => s.model === D.backtest.chosen), naive = sc.find(s => s.model === "naive");
+$("#gen").innerHTML = `updated <b>${esc(D.generated_utc)}</b>`;
+$("#stats").innerHTML = [
+  ["Posts scored", posts.toLocaleString(), `${D.lookback_days}-day window from ${D.window_from}`],
+  ["Tickers", allT.length, D.exchanges.map(e => e.key + " " + e.tickers.length).join(" · ")],
+  ["News articles", (D.news || []).length.toLocaleString(), "Exa, stance per article"],
+  ["Out-of-sample MAE", best ? fmt(best.mae_pct) + "%" : "—", naive ? `random walk ${fmt(naive.mae_pct)}% · ${best ? best.n : 0} forecasts` : ""],
+].map(([k, v, s]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${esc(s)}</div></div>`).join("");
+
+// exchange toggle
+$("#exseg").innerHTML = D.exchanges.map(e => `<button aria-pressed="${e.key === EX}" data-k="${e.key}">${esc(e.name)}</button>`).join("");
+$("#exseg").onclick = e => { const k = e.target.dataset.k; if (!k) return; EX = k; SEL = null; render(); };
+
+function divBar(v) {
+  const w = Math.min(Math.abs(v), 1) * 50;
+  const left = v >= 0 ? 50 : 50 - w;
+  return `<span class="div" aria-hidden="true"><i style="left:${left}%;width:${w}%;background:${v >= 0 ? "var(--up)" : "var(--down)"}"></i></span>`;
+}
+
+function render() {
+  [...$("#exseg").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.k === EX));
+  const ex = exOf(EX), T = ex.tickers, maxM = Math.max(1, ...T.map(t => t.mentions));
+  $("#tbl tbody").innerHTML = T.map((t, i) => {
+    const p = t.position;
+    return `<tr data-t="${t.ticker}" tabindex="0">
+      <td class="mono" style="color:var(--dim)">${i + 1}</td>
+      <td class="tk">${esc(t.name)}<small>${t.ticker}</small></td>
+      <td class="num mono">${fmt(t.price, pdp(ex.currency))}</td>
+      <td class="num mono ${cls(t.change_1d)}">${pct(t.change_1d)}</td>
+      <td><span class="mbar"><i style="width:${Math.max(3, t.mentions / maxM * 90)}px"></i><span class="mono">${t.mentions.toLocaleString()}</span></span></td>
+      <td><span class="mbar">${divBar(t.score)}<span class="mono ${cls(t.score)}">${t.score >= 0 ? "+" : ""}${t.score.toFixed(3)}</span></span></td>
+      <td><span class="dir ${dcls(t.direction)}">${darrow(t.direction)} ${t.direction}</span></td>
+      <td class="mono" style="color:var(--muted)">${t.momentum}</td>
+      <td class="num mono"><span class="${cls(t.pred.ret)}">${fmt(t.pred.price, pdp(ex.currency))}</span><br><small style="color:var(--dim)">${pct(t.pred.ret)} · ${t.pred.session}</small></td>
+      <td><span class="dir ${p.side === "Long" ? "up" : p.side === "Short" ? "down" : "flat"}">${p.side}</span></td></tr>`;
+  }).join("");
+  $("#tbl tbody").onclick = e => { const r = e.target.closest("tr"); if (r) { SEL = r.dataset.t; renderDetail(); document.getElementById("ticker").scrollIntoView(); } };
+  $("#tbl tbody").onkeydown = e => { if (e.key === "Enter") e.target.click(); };
+  scatter(T); mix(T);
+  if (!SEL) SEL = T[0].ticker;
+  renderDetail();
+}
+
+function scatter(T) {
+  const W = 560, H = 300, m = {l: 44, r: 16, t: 14, b: 34};
+  const xs = T.map(t => t.score), ys = T.map(t => Math.log10(1 + t.mentions));
+  const xr = Math.max(0.2, ...xs.map(Math.abs)) * 1.15, ymax = Math.max(1, ...ys) * 1.1;
+  const X = v => m.l + (v + xr) / (2 * xr) * (W - m.l - m.r), Y = v => H - m.b - v / ymax * (H - m.t - m.b);
+  let g = `<line x1="${X(0)}" x2="${X(0)}" y1="${m.t}" y2="${H - m.b}" stroke="#3f3f46" stroke-dasharray="3 4"/>`;
+  for (let i = 0; i <= 4; i++) { const v = ymax * i / 4, y = Y(v); g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="#1f1f24"/><text x="${m.l - 8}" y="${y + 4}" text-anchor="end">${Math.round(10 ** v - 1)}</text>`; }
+  g += `<text x="${m.l}" y="${H - 8}">← bearish</text><text x="${W - m.r}" y="${H - 8}" text-anchor="end">bullish →</text>`;
+  const placed = [];
+  T.forEach(t => {
+    const x = X(t.score), y = Y(Math.log10(1 + t.mentions)), c = t.direction === "Bullish" ? "var(--up)" : t.direction === "Bearish" ? "var(--down)" : "var(--flat)";
+    const lab = t.name.split(" ")[0];
+    let ly = y + 4; while (placed.some(p => Math.abs(p.y - ly) < 13 && Math.abs(p.x - x) < 90)) ly += 13;   // nudge overlapping labels down
+    placed.push({x, y: ly});
+    const right = x < W - 90;
+    g += `<g class="pt" data-t="${t.ticker}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="16" fill="transparent"/><circle cx="${x}" cy="${y}" r="7" fill="${c}" stroke="var(--panel)" stroke-width="2"/><text x="${right ? x + 11 : x - 11}" y="${ly}" text-anchor="${right ? "start" : "end"}" style="fill:var(--text)">${esc(lab)}</text></g>`;
+  });
+  $("#scatter").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Scatter of mentions against sentiment">${g}</svg>`;
+  $("#scatter").querySelectorAll(".pt").forEach(el => {
+    const t = T.find(x => x.ticker === el.dataset.t);
+    el.onmousemove = e => showTip(e, `<b>${esc(t.name)}</b> ${t.ticker}<br>mentions ${t.mentions}<br>score ${t.score.toFixed(3)} (${t.direction})<br>+${t.pos_posts} / −${t.neg_posts} posts`);
+    el.onmouseleave = hideTip; el.onclick = () => { SEL = t.ticker; renderDetail(); };
+  });
+}
+
+function mix(T) {
+  const srcs = [...new Set(T.flatMap(t => Object.keys(t.by_source)))].sort();
+  const cols = ["#93c5fd", "#d9f99d", "#c4b5fd"];
+  const W = 460, rowH = 34, H = T.length * rowH + 40, l = 92, max = Math.max(1, ...T.map(t => t.mentions));
+  let g = "";
+  T.forEach((t, i) => {
+    let x = l; const y = 10 + i * rowH;
+    g += `<text x="${l - 10}" y="${y + 15}" text-anchor="end" style="fill:var(--text)">${esc(t.name.split(" ")[0])}</text>`;
+    srcs.forEach((s, j) => {
+      const v = t.by_source[s] || 0, w = v / max * (W - l - 50);
+      if (v) g += `<rect class="seg2" data-i="${t.ticker}|${s}|${v}" x="${x}" y="${y + 4}" width="${Math.max(w - 2, 1)}" height="16" rx="3" fill="${cols[j % 3]}"/>`;
+      x += w;
+    });
+    g += `<text x="${x + 6}" y="${y + 16}">${t.mentions}</text>`;
+  });
+  const lg = srcs.map((s, j) => `<span style="display:inline-flex;gap:6px;align-items:center;margin-right:14px;font:12px var(--mono);color:var(--muted)"><i style="width:10px;height:10px;border-radius:3px;background:${cols[j % 3]}"></i>${s}</span>`).join("");
+  $("#mix").innerHTML = `<div>${lg}</div><svg viewBox="0 0 ${W} ${H - 20}" width="100%" role="img" aria-label="Posts by source">${g}</svg>`;
+  $("#mix").querySelectorAll(".seg2").forEach(el => { const [t, s, v] = el.dataset.i.split("|"); el.onmousemove = e => showTip(e, `${t}<br>${s}: ${v} posts`); el.onmouseleave = hideTip; });
+}
+
+function priceChart(t, cur) {
+  const W = 640, H = 260, m = {l: 8, r: 70, t: 12, b: 24}, h = t.history;
+  const lv = [...t.levels.support.map(x => x[0]), ...t.levels.resistance.map(x => x[0])];
+  const vals = [...h.map(p => p.c), t.pred.price, ...lv];
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * .06; lo -= pad; hi += pad;
+  const n = h.length + 1, X = i => m.l + i / (n - 1) * (W - m.l - m.r), Y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  let g = "";
+  t.levels.support.forEach(([v, k]) => g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--up)" stroke-opacity=".45" stroke-dasharray="4 5"/><text x="${W - m.r + 6}" y="${Y(v) + 4}" style="fill:var(--up)">S ${fmt(v, pdp(cur))}</text>`);
+  t.levels.resistance.forEach(([v, k]) => g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--down)" stroke-opacity=".45" stroke-dasharray="4 5"/><text x="${W - m.r + 6}" y="${Y(v) + 4}" style="fill:var(--down)">R ${fmt(v, pdp(cur))}</text>`);
+  const d = h.map((p, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(p.c).toFixed(1)}`).join("");
+  g += `<path d="${d} L${X(h.length - 1)},${H - m.b} L${X(0)},${H - m.b}Z" fill="url(#gfill)"/><path d="${d}" fill="none" stroke="var(--series)" stroke-width="2"/>`;
+  const lx = X(h.length - 1), ly = Y(h[h.length - 1].c), px = X(h.length), py = Y(t.pred.price);
+  g += `<line x1="${lx}" y1="${ly}" x2="${px}" y2="${py}" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 3"/><circle cx="${px}" cy="${py}" r="5" fill="var(--accent)" stroke="var(--panel)" stroke-width="2"/>`;
+  g += `<text x="${m.l}" y="${H - 6}">${h[0].d}</text><text x="${X(h.length - 1)}" y="${H - 6}" text-anchor="end">${h[h.length - 1].d}</text>`;
+  g += `<rect id="hov" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/><line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="#52525b" opacity="0"/>`;
+  return {svg: `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(t.name)} price, levels and forecast"><defs><linearGradient id="gfill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#93c5fd" stop-opacity=".18"/><stop offset="1" stop-color="#93c5fd" stop-opacity="0"/></linearGradient></defs>${g}</svg>`, X, n, W, m};
+}
+
+function dailyChart(t) {
+  const rows = t.daily.filter(r => r.session !== "next"), W = 420, H = 150, m = {l: 8, r: 8, t: 10, b: 22};
+  if (!rows.length) return `<p class="sub">No posts in the window.</p>`;
+  const max = Math.max(...rows.map(r => r.mentions)), bw = (W - m.l - m.r) / rows.length;
+  let g = "";
+  rows.forEach((r, i) => {
+    const h = r.mentions / max * (H - m.t - m.b), x = m.l + i * bw, c = r.sent > 0.0005 ? "var(--up)" : r.sent < -0.0005 ? "var(--down)" : "var(--flat)";
+    g += `<g class="db" data-i="${r.session}|${r.mentions}|${r.sent}"><rect x="${x}" y="${m.t}" width="${bw}" height="${H - m.t - m.b}" fill="transparent"/><rect x="${x + 2}" y="${H - m.b - h}" width="${Math.max(bw - 4, 2)}" height="${h}" rx="4" fill="${c}" fill-opacity=".85"/></g>`;
+  });
+  g += `<text x="${m.l}" y="${H - 5}">${rows[0].session.slice(5)}</text><text x="${W - m.r}" y="${H - 5}" text-anchor="end">${rows[rows.length - 1].session.slice(5)}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Posts per session coloured by sentiment">${g}</svg>`;
+}
+
+function renderDetail() {
+  const ex = exOf(EX), t = ex.tickers.find(x => x.ticker === SEL) || ex.tickers[0], cur = ex.currency, p = t.position;
+  $("#minis").innerHTML = ex.tickers.map(x => `<button class="mini" aria-pressed="${x.ticker === t.ticker}" data-t="${x.ticker}"><div class="n">${esc(x.name)}</div><div class="c">${x.ticker}</div><div class="p">${fmt(x.price, pdp(cur))}</div><div class="mono ${dcls(x.direction)}" style="font-size:12px">${darrow(x.direction)} ${x.direction} ${x.score.toFixed(2)}</div></button>`).join("");
+  $("#minis").onclick = e => { const b = e.target.closest(".mini"); if (b) { SEL = b.dataset.t; renderDetail(); } };
+  const pc = priceChart(t, cur);
+  const posHtml = p.side === "Flat" ? `<div class="side flat">Flat</div><p class="sub">${esc(p.reason)}.</p>` :
+    `<div class="side ${p.side === "Long" ? "up" : "down"}">${p.side}</div><p class="sub">${esc(p.reason)}.</p>
+     <div class="kv" style="margin-top:10px;grid-template-columns:repeat(3,1fr)"><div><span>Entry</span><b>${fmt(p.entry, pdp(cur))}</b></div><div><span>Stop</span><b>${fmt(p.stop, pdp(cur))}</b></div><div><span>Target</span><b>${fmt(p.target, pdp(cur))}</b></div></div><p class="sub mono">reward / risk ${fmt(p.rr)}</p>`;
+  const pv = t.levels.pivot;
+  $("#detail").innerHTML = `
+   <div class="card chart-card">
+     <div class="sh" style="margin:0"><div><h3>${esc(t.name)} <span class="mono" style="color:var(--dim)">${t.ticker}</span></h3><p>60 sessions · dashed lines = swing support (green) / resistance (red) · lime dot = n+1 forecast for ${t.pred.session}</p></div></div>
+     <div id="pc">${pc.svg}</div>
+     <div class="kv"><div><span>Close ${t.price_date}</span><b>${fmt(t.price, pdp(cur))}</b></div><div><span>n+1 forecast</span><b class="${cls(t.pred.ret)}">${fmt(t.pred.price, pdp(cur))}</b></div><div><span>Expected move</span><b class="${cls(t.pred.ret)}">${pct(t.pred.ret)}</b></div><div><span>RSI 14</span><b>${fmt(t.rsi, 0)}</b></div></div>
+     <div class="lvl"><span>Pivot ${fmt(pv.P, pdp(cur))}</span><span class="up">S1 ${fmt(pv.S1, pdp(cur))}</span><span class="up">S2 ${fmt(pv.S2, pdp(cur))}</span><span class="down">R1 ${fmt(pv.R1, pdp(cur))}</span><span class="down">R2 ${fmt(pv.R2, pdp(cur))}</span><span>ATR ${fmt(t.levels.atr, pdp(cur))}</span></div>
+     <p class="sub mono" style="margin-top:12px">price model ${pct(t.pred.ret_price_model)} · sentiment model ${pct(t.pred.ret_sent_model)} · used: ${t.pred.model}</p>
+   </div>
+   <div style="display:flex;flex-direction:column;gap:16px">
+     <div class="card pos-card"><span class="mono" style="font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em">Suggested position</span>${posHtml}</div>
+     <div class="card chart-card"><h3>Crowd per session</h3><p>Bar height = posts, colour = weighted sentiment. ${t.pos_posts} bullish · ${t.neg_posts} bearish posts.</p>${dailyChart(t)}</div>
+   </div>
+   <div class="card chart-card"><h3>Loudest posts</h3><p>Highest engagement × |sentiment|. Matched words shown below each post.</p><div class="posts">${t.top_posts.map(x => `<div class="post"><div class="m"><span class="src">${x.source}</span><span>${x.ts.replace("T", " ").slice(0, 16)} UTC</span><span class="${cls(x.sent)}">${x.sent > 0 ? "+" : ""}${x.sent}</span>${x.views ? `<span>${x.views.toLocaleString()} views</span>` : ""}<a href="${esc(x.url)}" target="_blank" rel="noopener">open ↗</a></div>${esc(x.text)}<div class="why">${esc(x.why)}</div></div>`).join("") || `<p class="sub">No scored posts.</p>`}</div></div>
+   <div class="card chart-card"><h3>News (Exa)</h3><p>Last ${D.lookback_days} days · stance from Exa's summary. News score ${t.news_sent.toFixed(2)}.</p><div class="posts">${t.news.map(n => `<div class="post"><div class="m"><span class="dir ${cls(n.score)}">${arrow(n.score)} ${n.score > 0 ? "Bullish" : n.score < 0 ? "Bearish" : "Neutral"}</span><span>${(n.published || "").slice(0, 10)}</span><a href="${esc(n.url)}" target="_blank" rel="noopener">open ↗</a></div><b>${esc(n.title)}</b><div class="why">${esc(n.summary)}</div></div>`).join("") || `<p class="sub">No news returned.</p>`}</div></div>`;
+  const svg = $("#pc svg"), hov = svg.querySelector("#hov"), xh = svg.querySelector("#xh");
+  hov.onmousemove = e => {
+    const r = svg.getBoundingClientRect(), vx = (e.clientX - r.left) / r.width * pc.W;
+    const i = Math.max(0, Math.min(t.history.length - 1, Math.round((vx - pc.m.l) / (pc.W - pc.m.l - pc.m.r) * (pc.n - 1))));
+    const x = pc.X(i); xh.setAttribute("x1", x); xh.setAttribute("x2", x); xh.setAttribute("opacity", 1);
+    showTip(e, `${t.history[i].d}<br>close ${fmt(t.history[i].c, pdp(cur))}`);
+  };
+  hov.onmouseleave = () => { xh.setAttribute("opacity", 0); hideTip(); };
+  document.querySelectorAll(".db").forEach(el => { const [s, n, v] = el.dataset.i.split("|"); el.onmousemove = e => showTip(e, `${s}<br>${n} posts<br>sentiment ${(+v).toFixed(3)}`); el.onmouseleave = hideTip; });
+}
+
+// backtest
+const names = {naive: "Random walk (close = last close)", price: "Price-only ridge", sentiment: "Price + sentiment ridge"};
+$("#bt tbody").innerHTML = sc.map(s => `<tr style="cursor:default"><td>${names[s.model]}${s.model === D.backtest.chosen ? ' <span class="dir up">used</span>' : ""}</td><td class="num mono">${s.n}</td><td class="num mono">${fmt(s.mae_pct, 3)}%</td><td class="num mono">${fmt(s.rmse_pct, 3)}%</td><td class="num mono">${s.direction_hit == null ? "—" : (s.direction_hit * 100).toFixed(1) + "%"}</td></tr>`).join("");
+(() => {
+  const rows = D.backtest.rows; if (!rows.length) return;
+  const days = [...new Set(rows.map(r => r.date))].sort(), models = ["naive", "price", "sentiment"], cols = {naive: "#71717a", price: "#93c5fd", sentiment: "#d9f99d"};
+  const err = (r, m) => Math.abs(Math.exp(r[m]) - Math.exp(r.y)) * 100;
+  const S = models.map(m => days.map(d => { const rs = rows.filter(r => r.date === d); return rs.reduce((a, r) => a + err(r, m), 0) / rs.length; }));
+  const W = 460, H = 220, mg = {l: 40, r: 10, t: 10, b: 26}, max = Math.max(...S.flat()) * 1.1;
+  const X = i => mg.l + (days.length === 1 ? .5 : i / (days.length - 1)) * (W - mg.l - mg.r), Y = v => H - mg.b - v / max * (H - mg.t - mg.b);
+  let g = ""; for (let i = 0; i <= 3; i++) { const v = max * i / 3; g += `<line x1="${mg.l}" x2="${W - mg.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f1f24"/><text x="${mg.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(1)}%</text>`; }
+  models.forEach((m, k) => { g += `<path d="${S[k].map((v, i) => `${i ? "L" : "M"}${X(i)},${Y(v)}`).join("")}" fill="none" stroke="${cols[m]}" stroke-width="2"/>` + S[k].map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="4" fill="${cols[m]}" stroke="var(--panel)" stroke-width="2"><title>${days[i]} ${m}: ${v.toFixed(2)}%</title></circle>`).join(""); });
+  g += `<text x="${mg.l}" y="${H - 6}">${days[0].slice(5)}</text><text x="${W - mg.r}" y="${H - 6}" text-anchor="end">${days[days.length - 1].slice(5)}</text>`;
+  const lg = models.map(m => `<span style="display:inline-flex;gap:6px;align-items:center;margin-right:14px;font:12px var(--mono);color:var(--muted)"><i style="width:14px;height:2px;background:${cols[m]}"></i>${m}</span>`).join("");
+  $("#errchart").innerHTML = `<div>${lg}</div><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Error per test day by model">${g}</svg>`;
+})();
+const sm = sc.find(s => s.model === "sentiment"), pm = sc.find(s => s.model === "price");
+$("#btnote").innerHTML = naive && sm && pm ? `<b>Honest read:</b> on ${sm.n} out-of-sample forecasts the sentiment model's error was ${fmt(sm.mae_pct, 3)}% vs ${fmt(naive.mae_pct, 3)}% for a random walk and ${fmt(pm.mae_pct, 3)}% for price-only. ${sm.mae_pct < naive.mae_pct ? "It beat the random walk on this sample" : "It did not beat the random walk on this sample"} — with only ${D.lookback_days} days of sentiment this is a small test, so treat the forecasts as a signal to research, not a trade instruction. Forecasts are capped at ±8%.` : "";
+$("#srcs").innerHTML = (D.sources || []).map(s => `<li><code>${s.exchange}</code> ${s.source} via ${s.via}: ${s.posts.toLocaleString()} posts</li>`).join("");
+$("#foot").textContent = `Window ${D.window_from} → ${D.generated_utc}.`;
+
+render();
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("in")), {threshold: .08});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

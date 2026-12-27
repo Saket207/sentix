@@ -1,0 +1,5819 @@
+{
+ "generated_utc": "2026-12-27 15:44 UTC",
+ "window_from": "2026-12-17",
+ "lookback_days": 10,
+ "exchanges": [
+  {
+   "key": "HK",
+   "name": "Hong Kong (HKEX)",
+   "currency": "HKD",
+   "sources": [
+    "lihkg",
+    "telegram"
+   ],
+   "tickers": [
+    {
+     "ticker": "9988.HK",
+     "code": "09988",
+     "name": "Alibaba",
+     "price": 83.6500015258789,
+     "price_date": "2026-12-24",
+     "change_1d": -0.0023851753354999783,
+     "mentions": 19,
+     "by_source": {
+      "telegram": 19
+     },
+     "social_sent": 0.05219060937849284,
+     "recent_sent": 0.0,
+     "news_sent": 0.25,
+     "score": 0.11153342656494498,
+     "direction": "Bullish",
+     "momentum": "Fading",
+     "pos_posts": 3,
+     "neg_posts": 1,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.0021076708267885407,
+      "price": 83.47388052574715,
+      "ret_price_model": -0.0021076708267885407,
+      "ret_sent_model": 0.0013910501455594673,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        83.05,
+        1
+       ],
+       [
+        79.9,
+        2
+       ]
+      ],
+      "resistance": [
+       [
+        89.3,
+        1
+       ],
+       [
+        95.2,
+        2
+       ],
+       [
+        102.6,
+        1
+       ]
+      ],
+      "pivot": {
+       "P": 84.05,
+       "R1": 85.4,
+       "S1": 82.5,
+       "R2": 86.95,
+       "S2": 81.15
+      },
+      "atr": 2.5678563799176897
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 44.047196562338364,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 106.6
+      },
+      {
+       "d": "2026-10-02",
+       "c": 104.4
+      },
+      {
+       "d": "2026-10-05",
+       "c": 105.4
+      },
+      {
+       "d": "2026-10-06",
+       "c": 108.2
+      },
+      {
+       "d": "2026-10-07",
+       "c": 105.4
+      },
+      {
+       "d": "2026-10-08",
+       "c": 104.3
+      },
+      {
+       "d": "2026-10-09",
+       "c": 107.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 108.2
+      },
+      {
+       "d": "2026-10-13",
+       "c": 107.2
+      },
+      {
+       "d": "2026-10-14",
+       "c": 110.5
+      },
+      {
+       "d": "2026-10-15",
+       "c": 106.4
+      },
+      {
+       "d": "2026-10-16",
+       "c": 108.8
+      },
+      {
+       "d": "2026-10-20",
+       "c": 104.9
+      },
+      {
+       "d": "2026-10-21",
+       "c": 103.7
+      },
+      {
+       "d": "2026-10-22",
+       "c": 97.35
+      },
+      {
+       "d": "2026-10-23",
+       "c": 97.8
+      },
+      {
+       "d": "2026-10-26",
+       "c": 97.95
+      },
+      {
+       "d": "2026-10-27",
+       "c": 97.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 98.9
+      },
+      {
+       "d": "2026-10-29",
+       "c": 96.1
+      },
+      {
+       "d": "2026-10-30",
+       "c": 97.05
+      },
+      {
+       "d": "2026-11-02",
+       "c": 99.45
+      },
+      {
+       "d": "2026-11-03",
+       "c": 99.55
+      },
+      {
+       "d": "2026-11-04",
+       "c": 100.6
+      },
+      {
+       "d": "2026-11-05",
+       "c": 109.1
+      },
+      {
+       "d": "2026-11-06",
+       "c": 104.9
+      },
+      {
+       "d": "2026-11-09",
+       "c": 104.6
+      },
+      {
+       "d": "2026-11-10",
+       "c": 101.6
+      },
+      {
+       "d": "2026-11-11",
+       "c": 100.6
+      },
+      {
+       "d": "2026-11-12",
+       "c": 93.8
+      },
+      {
+       "d": "2026-11-13",
+       "c": 90.55
+      },
+      {
+       "d": "2026-11-16",
+       "c": 90.15
+      },
+      {
+       "d": "2026-11-17",
+       "c": 85.45
+      },
+      {
+       "d": "2026-11-18",
+       "c": 85.25
+      },
+      {
+       "d": "2026-11-19",
+       "c": 80.55
+      },
+      {
+       "d": "2026-11-20",
+       "c": 83.35
+      },
+      {
+       "d": "2026-11-23",
+       "c": 83.05
+      },
+      {
+       "d": "2026-11-24",
+       "c": 82.2
+      },
+      {
+       "d": "2026-11-25",
+       "c": 81.2
+      },
+      {
+       "d": "2026-11-26",
+       "c": 82.5
+      },
+      {
+       "d": "2026-11-27",
+       "c": 88.3
+      },
+      {
+       "d": "2026-11-30",
+       "c": 89.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 87.35
+      },
+      {
+       "d": "2026-12-02",
+       "c": 86.7
+      },
+      {
+       "d": "2026-12-03",
+       "c": 86.2
+      },
+      {
+       "d": "2026-12-04",
+       "c": 83.75
+      },
+      {
+       "d": "2026-12-07",
+       "c": 84.55
+      },
+      {
+       "d": "2026-12-08",
+       "c": 85.8
+      },
+      {
+       "d": "2026-12-09",
+       "c": 85.8
+      },
+      {
+       "d": "2026-12-10",
+       "c": 85.3
+      },
+      {
+       "d": "2026-12-11",
+       "c": 84.4
+      },
+      {
+       "d": "2026-12-14",
+       "c": 85.2
+      },
+      {
+       "d": "2026-12-15",
+       "c": 83.75
+      },
+      {
+       "d": "2026-12-16",
+       "c": 82.1
+      },
+      {
+       "d": "2026-12-17",
+       "c": 82.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 81.45
+      },
+      {
+       "d": "2026-12-21",
+       "c": 84.45
+      },
+      {
+       "d": "2026-12-22",
+       "c": 81.5
+      },
+      {
+       "d": "2026-12-23",
+       "c": 83.85
+      },
+      {
+       "d": "2026-12-24",
+       "c": 83.65
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 3,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 4,
+       "sent": 0.1567
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 5,
+       "sent": 0.0939
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 6,
+       "sent": 0.0
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T08:48:49Z",
+       "sent": 0.5,
+       "why": "+升",
+       "text": "港股收市升近1%　科指升近3%\n\n港股在22000點以上徘徊，恒生指數收市報22214點，升208點，升幅近1%。主板成交約1796億元。 科技指數高收逾2.5%，成為升市主要動力。快手升逾12%，是升幅最大恒指成份股，阿里巴巴升近4%收市。部分醫藥及汽車股亦造好，小鵬汽車高收逾13%，蔚來升近10%。 重磅金融股向好，滙控升近1%。內銀及內險股亦向好。 編輯：羅煒皓\n\n2026-12-21 16:46:00",
+       "url": "https://t.me/rthk_new_c/405097",
+       "views": 739,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T23:04:46Z",
+       "sent": 0.5,
+       "why": "+升",
+       "text": "港股ADR普遍較本港收市上升\n\n港股美國預託證券（ADR）普遍較本港收市上升。 金融股方面，滙控ADR較本港收市升約0.2%，友邦和港交所則升逾0.5%。 至於科技股，阿里巴巴ADR較本港收市升1.7%。 編輯：張詩民\n\n2026-12-23 07:03:00",
+       "url": "https://t.me/rthk_new_c/405243",
+       "views": 533,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T08:41:56Z",
+       "sent": -0.25,
+       "why": "+升 -跌 -大跌",
+       "text": "港股高收15點　公用股造好　晶片及AI相關股份大跌\n\n港股全日窄幅波動，恒生指數高低點數波幅不足190點，收市報22230點，升15點。主板成交額近1699億元。 科技指數急挫近3%，收報3545點。ATMXJ跌近1%至逾3%，阿里巴巴表現較差。中芯及華虹跌近7%至逾8%，是表現最差兩隻藍籌股；長飛光纖光纜、中際旭創、智譜大跌近13%至近14%。 地產、金融、公用股上升，中電、華潤電力及電能實業升逾2%至逾3%；重磅股滙控及友邦分別升逾",
+       "url": "https://t.me/rthk_new_c/405203",
+       "views": 676,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-23T04:19:48Z",
+       "sent": 0.25,
+       "why": "+升 +新高 -跌",
+       "text": "恒指半日升477點　科指升2%\n\n港股連升4日，恒生指數高見22858點，升628點，創逾3星期新高。恒指中午收市報22707點，升477點，升幅2.15%，半日主板成交額逾1026億元。 科技指數報3617點，升幅2%。ATMXJ上升，騰訊升近5%，是升幅最大恒指及科指成份股；美團及阿里巴巴升近4%。 內房、汽車、資源和金融股向上。 部分內需股、人工智能大模型股向下，智譜急挫逾8%，連跌兩日。比亞迪電子和老鋪黃金逆市跌逾1%。 編輯：",
+       "url": "https://t.me/rthk_new_c/405273",
+       "views": 598,
+       "likes": 0
+      }
+     ],
+     "news": [
+      {
+       "title": "Alibaba says to partner with Apple on AI features, sending shares surging | DD News",
+       "url": "https://ddnews.gov.in/en/alibaba-says-to-partner-with-apple-on-ai-features-sending-shares-surging/",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Alibaba shares surged after its chairman said Apple chose the company to power AI features on iPhones sold in China."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Alibaba-W (09988.HK) Falls Over 5%, Share Price Hits New Low Since Late January Last Year; US Reportedly Plans to Tighten Chip Controls",
+       "url": "https://gmteight.com/flash/detail/1611829",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Alibaba shares fell over 5% to HK$85.1, their lowest level since late January last year."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Citi cuts Alibaba price target after company forecasts slower cloud revenue growth next year",
+       "url": "https://gmteight.com/flash/detail/1618575",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Citi cut Alibaba’s price targets after the company forecast slower cloud revenue growth next year."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong stock market movement | Hang Seng Tech Index hits lowest since September 2024; Alibaba-W (09988.HK) falls over 5%, Tencent (00700.HK) drops over 3%",
+       "url": "https://www.gmt8press.com/flash/detail/1568234",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Alibaba-W fell 5.3% as Hong Kong internet stocks sold off and the Hang Seng Tech Index hit its lowest level since September 2024."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Alibaba-W (09988.HK) rose nearly 4% in early trading; Cook confirms Apple Intelligence to integrate with Alibaba's Qwen large model.",
+       "url": "https://gmteight.com/flash/detail/1559153",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Alibaba shares rose 3.10% in early trading after Tim Cook confirmed Apple Intelligence would integrate Alibaba’s Qwen model."
+      },
+      {
+       "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+       "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
+       "published": "2026-12-23T07:02:22.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Alibaba shares rose 2.6% after reports it may buy Intel AI chips, though no firm orders have been placed."
+      },
+      {
+       "title": "Why is Alibaba stock rallying today? By Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/why-is-alibaba-stock-rallying-today-93CH-5102039",
+       "published": "2026-12-23T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Alibaba shares rose on reports of a potential large purchase of Intel AI chips and reduced concern that US restrictions on AI chip sales to China will pass unchanged."
+      },
+      {
+       "title": "GMT EIGHT - Latest - JPMorgan: Alibaba Cloud's profit will surpass AI spending for the first time; maintains \"Overweight\" rating on Alibaba-W (09988.HK) with a target price of HK$195",
+       "url": "https://gmteight.com/flash/detail/1555122",
+       "published": "2026-12-25T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — JPMorgan maintains an “Overweight” rating, expecting Alibaba Cloud profits to exceed AI development losses, though it cut its HK$ target price to HK$195."
+      }
+     ]
+    },
+    {
+     "ticker": "0700.HK",
+     "code": "00700",
+     "name": "Tencent",
+     "price": 358.79998779296875,
+     "price_date": "2026-12-24",
+     "change_1d": -0.004991731225956086,
+     "mentions": 17,
+     "by_source": {
+      "telegram": 17
+     },
+     "social_sent": 0.10519806287473608,
+     "recent_sent": 0.5,
+     "news_sent": -0.375,
+     "score": -0.03886135598768474,
+     "direction": "Neutral",
+     "momentum": "Rising",
+     "pos_posts": 7,
+     "neg_posts": 2,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.004028178458744838,
+      "price": 357.3575844904949,
+      "ret_price_model": -0.004028178458744838,
+      "ret_sent_model": -0.002462416200352686,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        358.2,
+        2
+       ],
+       [
+        334.9333,
+        3
+       ]
+      ],
+      "resistance": [
+       [
+        376.6,
+        2
+       ],
+       [
+        411.2,
+        1
+       ],
+       [
+        419.2,
+        2
+       ]
+      ],
+      "pivot": {
+       "P": 359.6,
+       "R1": 369.0,
+       "S1": 351.2,
+       "R2": 377.4,
+       "S2": 341.8
+      },
+      "atr": 9.628568376813616
+     },
+     "position": {
+      "side": "Short",
+      "entry": 358.79998779296875,
+      "stop": 376.6000061035156,
+      "target": 358.1999969482422,
+      "rr": 0.0337073161532118,
+      "reason": "forecast and sentiment point the same way"
+     },
+     "rsi": 52.2041053376215,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 431.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 421.2
+      },
+      {
+       "d": "2026-10-05",
+       "c": 423.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 428.2
+      },
+      {
+       "d": "2026-10-07",
+       "c": 420.6
+      },
+      {
+       "d": "2026-10-08",
+       "c": 411.4
+      },
+      {
+       "d": "2026-10-09",
+       "c": 424.8
+      },
+      {
+       "d": "2026-10-12",
+       "c": 425.8
+      },
+      {
+       "d": "2026-10-13",
+       "c": 425.2
+      },
+      {
+       "d": "2026-10-14",
+       "c": 423.4
+      },
+      {
+       "d": "2026-10-15",
+       "c": 417.8
+      },
+      {
+       "d": "2026-10-16",
+       "c": 417.8
+      },
+      {
+       "d": "2026-10-20",
+       "c": 410.4
+      },
+      {
+       "d": "2026-10-21",
+       "c": 393.8
+      },
+      {
+       "d": "2026-10-22",
+       "c": 382.4
+      },
+      {
+       "d": "2026-10-23",
+       "c": 386.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 386.4
+      },
+      {
+       "d": "2026-10-27",
+       "c": 385.2
+      },
+      {
+       "d": "2026-10-28",
+       "c": 387.6
+      },
+      {
+       "d": "2026-10-29",
+       "c": 377.6
+      },
+      {
+       "d": "2026-10-30",
+       "c": 383.6
+      },
+      {
+       "d": "2026-11-02",
+       "c": 392.2
+      },
+      {
+       "d": "2026-11-03",
+       "c": 397.2
+      },
+      {
+       "d": "2026-11-04",
+       "c": 401.6
+      },
+      {
+       "d": "2026-11-05",
+       "c": 430.4
+      },
+      {
+       "d": "2026-11-06",
+       "c": 419.8
+      },
+      {
+       "d": "2026-11-09",
+       "c": 418.4
+      },
+      {
+       "d": "2026-11-10",
+       "c": 417.8
+      },
+      {
+       "d": "2026-11-11",
+       "c": 409.6
+      },
+      {
+       "d": "2026-11-12",
+       "c": 398.8
+      },
+      {
+       "d": "2026-11-13",
+       "c": 386.6
+      },
+      {
+       "d": "2026-11-16",
+       "c": 390.4
+      },
+      {
+       "d": "2026-11-17",
+       "c": 376.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 372.8
+      },
+      {
+       "d": "2026-11-19",
+       "c": 348.4
+      },
+      {
+       "d": "2026-11-20",
+       "c": 344.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 344.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 341.6
+      },
+      {
+       "d": "2026-11-25",
+       "c": 337.4
+      },
+      {
+       "d": "2026-11-26",
+       "c": 341.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 352.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 359.2
+      },
+      {
+       "d": "2026-12-01",
+       "c": 350.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 345.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 341.8
+      },
+      {
+       "d": "2026-12-04",
+       "c": 334.4
+      },
+      {
+       "d": "2026-12-07",
+       "c": 339.2
+      },
+      {
+       "d": "2026-12-08",
+       "c": 349.4
+      },
+      {
+       "d": "2026-12-09",
+       "c": 347.6
+      },
+      {
+       "d": "2026-12-10",
+       "c": 349.4
+      },
+      {
+       "d": "2026-12-11",
+       "c": 347.2
+      },
+      {
+       "d": "2026-12-14",
+       "c": 351.2
+      },
+      {
+       "d": "2026-12-15",
+       "c": 345.4
+      },
+      {
+       "d": "2026-12-16",
+       "c": 342.4
+      },
+      {
+       "d": "2026-12-17",
+       "c": 342.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 341.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 349.4
+      },
+      {
+       "d": "2026-12-22",
+       "c": 344.6
+      },
+      {
+       "d": "2026-12-23",
+       "c": 360.6
+      },
+      {
+       "d": "2026-12-24",
+       "c": 358.8
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-21",
+       "mentions": 2,
+       "sent": 0.5
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 4,
+       "sent": 0.1332
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 5,
+       "sent": -0.0396
+      },
+      {
+       "session": "next",
+       "mentions": 6,
+       "sent": 0.2314
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-23T04:19:48Z",
+       "sent": 0.25,
+       "why": "+升 +新高 -跌",
+       "text": "恒指半日升477點　科指升2%\n\n港股連升4日，恒生指數高見22858點，升628點，創逾3星期新高。恒指中午收市報22707點，升477點，升幅2.15%，半日主板成交額逾1026億元。 科技指數報3617點，升幅2%。ATMXJ上升，騰訊升近5%，是升幅最大恒指及科指成份股；美團及阿里巴巴升近4%。 內房、汽車、資源和金融股向上。 部分內需股、人工智能大模型股向下，智譜急挫逾8%，連跌兩日。比亞迪電子和老鋪黃金逆市跌逾1%。 編輯：",
+       "url": "https://t.me/rthk_new_c/405273",
+       "views": 598,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-18T12:56:24Z",
+       "sent": 0.5,
+       "why": "+升",
+       "text": "MiniMax安全负责人：AI正大幅降低网络攻击门槛，未来几年密码分析能力或超越顶尖人类专家 \n\n【MiniMax安全负责人：AI正大幅降低网络攻击门槛，未来几年密码分析能力或超越顶尖人类专家】金色财经报道，12月18日，MiniMax 安全负责人 Atum Li 在接受腾讯科技采访时表示，AI正在显著降低网络攻击的技术门槛，未来甚至可能让缺乏网络安全专业知识的人借助AI实施复杂攻击。他指出，AI对攻击者和防御者的效率提升并不对称：攻击",
+       "url": "https://t.me/jin10/41847",
+       "views": 15,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-20T11:59:05Z",
+       "sent": 0.5,
+       "why": "+增长",
+       "text": "腾讯云副总裁胡利明：AI入口与传统App将长期并存，金融机构应双通道布局 \n\n【腾讯云副总裁胡利明：AI入口与传统App将长期并存，金融机构应双通道布局】金色财经报道，12月20日，国民财富发展研究合作平台“创新生态”大会在北京举行，腾讯云副总裁胡利明围绕金融业AI落地路径、服务入口演化等话题分享了观点。针对行业关注的金融服务入口是否走向差异化、多样化的问题，胡利明认为，AI入口与金融机构自有移动端App，在未来较长一段时间内将处于并存",
+       "url": "https://t.me/jin10/42061",
+       "views": 14,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T09:54:58Z",
+       "sent": 0.5,
+       "why": "+升",
+       "text": "腾讯首个金融Personal Agent将于12月底推出 \n\n【腾讯首个金融Personal Agent将于12月底推出】金色财经报道，12月22日，腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财。Rena览财曾以金融AIAgent的定位开放公测，此次正式发布的产品定位将升级为金融Personal Agent，并推出独立APP，主要面向个人投资者，帮助用户更",
+       "url": "https://t.me/jin10/42315",
+       "views": 9,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-27T06:11:38Z",
+       "sent": 0.5,
+       "why": "+涨",
+       "text": "MiniMax本周获南向资金净买入金额超13亿港元\n\n【MiniMax本周获南向资金净买入金额超13亿港元】金色财经报道，12月27日，本周（12月21日至12月24日）港股市场主要股指全线上涨。据统计，本周南向资金合计净卖出13.17亿港元。从本周上榜成交活跃股名单来看，本周共有23只个股上榜，Minimax-W本周港股通合计买卖总额最高，达到258.54亿港元；智谱紧随其后，为243.02亿港元；其他还有腾讯控股、中芯国际本周港股通",
+       "url": "",
+       "views": 6,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-27T06:11:38Z",
+       "sent": 0.5,
+       "why": "+涨",
+       "text": "MiniMax本周获南向资金净买入金额超13亿港元 \n\n【MiniMax本周获南向资金净买入金额超13亿港元】金色财经报道，12月27日，本周（12月21日至12月24日）港股市场主要股指全线上涨。据统计，本周南向资金合计净卖出13.17亿港元。从本周上榜成交活跃股名单来看，本周共有23只个股上榜，Minimax-W本周港股通合计买卖总额最高，达到258.54亿港元；智谱紧随其后，为243.02亿港元；其他还有腾讯控股、中芯国际本周港股",
+       "url": "https://t.me/jin10/42971",
+       "views": 6,
+       "likes": 0
+      }
+     ],
+     "news": [
+      {
+       "title": "GMT EIGHT - Latest - UOB Kay Hian: Cuts Tencent target price to HK$500, AI-related costs weigh on profitability",
+       "url": "https://www.gmt8press.com/flash/detail/1616917",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — UOB Kay Hian keeps its Buy rating, but cuts its target price to HK$500 as AI costs and higher spending pressure profitability and cash flow."
+      },
+      {
+       "title": "Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump | South China Morning Post",
+       "url": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
+       "published": "2026-12-24T04:00:38.000Z",
+       "score": -1.0,
+       "summary": "Bearish — despite leading Hong Kong buy-backs with HK$32.4 billion, Tencent is repurchasing shares amid a market rout and falling share prices."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Tencent Holdings (00700.HK) falls over 3%, stock price down over 10% cumulatively in the past six days, Q3 report to be disclosed next week.",
+       "url": "https://gmt8press.com/flash/detail/1607006",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Tencent fell over 3% and is down more than 10% across six consecutive sessions ahead of its Q3 results next week."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Tencent Holdings (00700.HK) falls over 3% again, Q3 results to be released tomorrow, accelerated AI investment may drag on profitability.",
+       "url": "https://gmteight.com/flash/detail/1611842",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Tencent shares fell nearly 3% ahead of Q3 results, with accelerated AI investment raising concerns about profitability."
+      },
+      {
+       "title": "GMT EIGHT - Latest - UBS: Cuts Tencent target price to HK$660, AI progress impressive but earnings need time to catch up",
+       "url": "https://www.gmt8press.com/flash/detail/1619018",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — UBS cut its target price to HK$660 and lowered earnings forecasts as core growth slows, despite impressive AI progress."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Morgan Stanley: Cuts Tencent's Hong Kong stock target price, maintains overweight rating.",
+       "url": "https://gmteight.com/flash/detail/1616183",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — Morgan Stanley maintains an Overweight rating but cuts its target price to HK$480 as higher AI spending and weak consumption pressure near-term earnings."
+      },
+      {
+       "title": "0700.HK: Tencent highlights Hy4.1... - OpenBell AI",
+       "url": "https://news.openbell.live/news/0700-hk-tencent-highlights-hy41-flashs-office-task-benchmark-results-2026-12-26",
+       "published": "2026-12-26T13:12:59.000Z",
+       "score": 0.0,
+       "summary": "Neutral — Hy4.1 Flash is a product and developer-ecosystem update, and coverage does not establish that it caused Tencent shares to rise."
+      },
+      {
+       "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal By Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+       "published": "2026-12-23T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Tencent shares rose 4.4% after reports it may join a multibillion-dollar order for Intel AI chips, though no firm orders have been placed."
+      }
+     ]
+    },
+    {
+     "ticker": "0005.HK",
+     "code": "00005",
+     "name": "HSBC",
+     "price": 123.5,
+     "price_date": "2026-12-24",
+     "change_1d": 0.004065040650406582,
+     "mentions": 11,
+     "by_source": {
+      "telegram": 10,
+      "lihkg": 1
+     },
+     "social_sent": 0.22190942338506958,
+     "recent_sent": 0.5,
+     "news_sent": 0.125,
+     "score": 0.1928365963695487,
+     "direction": "Bullish",
+     "momentum": "Rising",
+     "pos_posts": 5,
+     "neg_posts": 0,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.004385880142305889,
+      "price": 122.9595298873633,
+      "ret_price_model": -0.004385880142305889,
+      "ret_sent_model": -0.0037897388387857617,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        115.5,
+        1
+       ]
+      ],
+      "resistance": [
+       [
+        126.1,
+        1
+       ],
+       [
+        132.2667,
+        3
+       ],
+       [
+        142.65,
+        2
+       ]
+      ],
+      "pivot": {
+       "P": 123.0,
+       "R1": 124.6,
+       "S1": 121.4,
+       "R2": 126.2,
+       "S2": 119.8
+      },
+      "atr": 2.671428680419922
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 41.624177502239064,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 158.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 149.5
+      },
+      {
+       "d": "2026-10-05",
+       "c": 149.9
+      },
+      {
+       "d": "2026-10-06",
+       "c": 152.8
+      },
+      {
+       "d": "2026-10-07",
+       "c": 149.9
+      },
+      {
+       "d": "2026-10-08",
+       "c": 142.6
+      },
+      {
+       "d": "2026-10-09",
+       "c": 145.2
+      },
+      {
+       "d": "2026-10-12",
+       "c": 148.1
+      },
+      {
+       "d": "2026-10-13",
+       "c": 150.7
+      },
+      {
+       "d": "2026-10-14",
+       "c": 148.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 147.9
+      },
+      {
+       "d": "2026-10-16",
+       "c": 149.7
+      },
+      {
+       "d": "2026-10-20",
+       "c": 144.7
+      },
+      {
+       "d": "2026-10-21",
+       "c": 145.8
+      },
+      {
+       "d": "2026-10-22",
+       "c": 144.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 142.5
+      },
+      {
+       "d": "2026-10-26",
+       "c": 142.2
+      },
+      {
+       "d": "2026-10-27",
+       "c": 134.3
+      },
+      {
+       "d": "2026-10-28",
+       "c": 135.6
+      },
+      {
+       "d": "2026-10-29",
+       "c": 135.5
+      },
+      {
+       "d": "2026-10-30",
+       "c": 135.7
+      },
+      {
+       "d": "2026-11-02",
+       "c": 133.7
+      },
+      {
+       "d": "2026-11-03",
+       "c": 134.1
+      },
+      {
+       "d": "2026-11-04",
+       "c": 136.4
+      },
+      {
+       "d": "2026-11-05",
+       "c": 141.1
+      },
+      {
+       "d": "2026-11-06",
+       "c": 137.5
+      },
+      {
+       "d": "2026-11-09",
+       "c": 137.3
+      },
+      {
+       "d": "2026-11-10",
+       "c": 143.3
+      },
+      {
+       "d": "2026-11-11",
+       "c": 141.6
+      },
+      {
+       "d": "2026-11-12",
+       "c": 140.7
+      },
+      {
+       "d": "2026-11-13",
+       "c": 139.9
+      },
+      {
+       "d": "2026-11-16",
+       "c": 140.5
+      },
+      {
+       "d": "2026-11-17",
+       "c": 138.5
+      },
+      {
+       "d": "2026-11-18",
+       "c": 136.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 133.3
+      },
+      {
+       "d": "2026-11-20",
+       "c": 129.2
+      },
+      {
+       "d": "2026-11-23",
+       "c": 129.6
+      },
+      {
+       "d": "2026-11-24",
+       "c": 130.6
+      },
+      {
+       "d": "2026-11-25",
+       "c": 128.6
+      },
+      {
+       "d": "2026-11-26",
+       "c": 128.4
+      },
+      {
+       "d": "2026-11-27",
+       "c": 129.9
+      },
+      {
+       "d": "2026-11-30",
+       "c": 130.5
+      },
+      {
+       "d": "2026-12-01",
+       "c": 129.9
+      },
+      {
+       "d": "2026-12-02",
+       "c": 130.8
+      },
+      {
+       "d": "2026-12-03",
+       "c": 132.2
+      },
+      {
+       "d": "2026-12-04",
+       "c": 129.2
+      },
+      {
+       "d": "2026-12-07",
+       "c": 128.5
+      },
+      {
+       "d": "2026-12-08",
+       "c": 129.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 127.5
+      },
+      {
+       "d": "2026-12-10",
+       "c": 127.9
+      },
+      {
+       "d": "2026-12-11",
+       "c": 123.4
+      },
+      {
+       "d": "2026-12-14",
+       "c": 123.2
+      },
+      {
+       "d": "2026-12-15",
+       "c": 121.9
+      },
+      {
+       "d": "2026-12-16",
+       "c": 118.7
+      },
+      {
+       "d": "2026-12-17",
+       "c": 117.2
+      },
+      {
+       "d": "2026-12-18",
+       "c": 118.8
+      },
+      {
+       "d": "2026-12-21",
+       "c": 119.6
+      },
+      {
+       "d": "2026-12-22",
+       "c": 120.9
+      },
+      {
+       "d": "2026-12-23",
+       "c": 123.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 123.5
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 4,
+       "sent": 0.1723
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 2,
+       "sent": 0.3376
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "next",
+       "mentions": 2,
+       "sent": 0.5
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T09:59:53Z",
+       "sent": 0.667,
+       "why": "+增長 +買",
+       "text": "滙豐擬合併旗下滙豐投資管理香港及恒生投資\n\n滙豐銀行公布，有意合併旗下滙豐投資管理香港及恒生投資，成為香港領先的零售基金、香港交易所買賣基金（ETF）及跨境ETF供應商之一。待完成監管及法定程序後，合併預計明年完成。 滙豐說，今次是今年1月將恒生銀行私有化後，專注加快香港業務增長的舉措之一。滙豐集中資源發展具明顯競爭優勢、最具增長潛力及最能支持客戶發展的業務領域，進一步鞏固領導地位及擴大市場佔有率。 合併後業務將以滙豐環球投資管理（香港",
+       "url": "https://t.me/rthk_new_c/405107",
+       "views": 780,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T07:10:56Z",
+       "sent": 0.25,
+       "why": "+升 +突破 -調查",
+       "text": "強積金首階段全自由行實施　分析指資產配置要考慮風險承受能力\n\n強積金全自由行首階段正式實施，約100萬名在去年5月1日或之後入職的「打工仔女」，可以將僱主的累積強制性供款，全數轉至僱員自選的強積金計劃個人帳戶，每個公曆年，即是1月初至12月底，可以透過「積金易」平台轉移一次，毋須經過僱主批核。 「全自由行」實施後，強積金資產可以在各受託人基金之間自由流動，業界亦推出優惠吸客，包括提供一次性紅利回贈和基金管理費回贈等。滙豐認為，「全自由行",
+       "url": "https://t.me/rthk_new_c/405090",
+       "views": 810,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-18T13:28:44Z",
+       "sent": 0.667,
+       "why": "+升 +增长",
+       "text": "汇丰报告：2026年前9个月稳定币实际支付规模达4820亿美元，同比增长45% \n\n【汇丰报告：2026年前9个月稳定币实际支付规模达4820亿美元，同比增长45%】金色财经报道，12月18日，汇丰数字资产团队发布的《2027年数字资产与货币展望》报告显示，2026年前9个月稳定币实际支付规模达到4820亿美元，同比增长45%，数据来自Allium。同期稳定币总供应量变化不大，支付活动增长显示其实际应用正在扩大。报告预计，2027年稳定",
+       "url": "https://t.me/jin10/41853",
+       "views": 14,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-27T06:11:38Z",
+       "sent": 0.5,
+       "why": "+涨",
+       "text": "MiniMax本周获南向资金净买入金额超13亿港元\n\n【MiniMax本周获南向资金净买入金额超13亿港元】金色财经报道，12月27日，本周（12月21日至12月24日）港股市场主要股指全线上涨。据统计，本周南向资金合计净卖出13.17亿港元。从本周上榜成交活跃股名单来看，本周共有23只个股上榜，Minimax-W本周港股通合计买卖总额最高，达到258.54亿港元；智谱紧随其后，为243.02亿港元；其他还有腾讯控股、中芯国际本周港股通",
+       "url": "",
+       "views": 6,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-27T06:11:38Z",
+       "sent": 0.5,
+       "why": "+涨",
+       "text": "MiniMax本周获南向资金净买入金额超13亿港元 \n\n【MiniMax本周获南向资金净买入金额超13亿港元】金色财经报道，12月27日，本周（12月21日至12月24日）港股市场主要股指全线上涨。据统计，本周南向资金合计净卖出13.17亿港元。从本周上榜成交活跃股名单来看，本周共有23只个股上榜，Minimax-W本周港股通合计买卖总额最高，达到258.54亿港元；智谱紧随其后，为243.02亿港元；其他还有腾讯控股、中芯国际本周港股",
+       "url": "https://t.me/jin10/42971",
+       "views": 6,
+       "likes": 0
+      }
+     ],
+     "news": [
+      {
+       "title": "GMT EIGHT - Latest - HSBC Holdings' third-quarter profit slightly below estimates; announces share buyback of up to $1 billion",
+       "url": "https://gmteight.com/flash/detail/1576039",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — profit slightly missed estimates, though HSBC announced a buyback of up to $1 billion."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | HSBC Holdings (00005.HK) falls over 3%; Morgan Stanley says rising deposit competition will pressure net interest margin, pullback makes short-term valuation more attractive.",
+       "url": "https://gmteight.com/flash/detail/1587046",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — HSBC fell 3.1% as Morgan Stanley warned that deposit competition could squeeze net interest margins."
+      },
+      {
+       "title": "HSBC to combine Hong Kong asset management businesses - About HSBC | HSBC Hong Kong",
+       "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-to-combine-hong-kong-asset-management-businesses",
+       "published": "2026-12-21T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — combining the asset-management businesses could broaden HSBC’s investment offerings, but the announcement alone doesn’t establish a material effect on HSBC shares."
+      },
+      {
+       "title": "HSBC proposes combined Hong Kong asset management businesses | HSBC news | HSBC Holdings plc",
+       "url": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-proposes-combined-hong-kong-asset-management-businesses",
+       "published": "2026-12-21T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — the proposed Hong Kong asset-management combination could support growth, but the announcement alone does not establish a material impact on HSBC shares."
+      },
+      {
+       "title": "GMT EIGHT - Latest - UBS: HSBC Holdings (00005.HK) Q3 Pre-Provision Profit Below Expectations; Maintains \"Neutral\" Rating",
+       "url": "https://gmteight.com/flash/detail/1576462",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — UBS says HSBC’s Q3 pre-provision profit fell short of expectations and maintains its Neutral rating."
+      },
+      {
+       "title": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration | live",
+       "url": "https://live.euronext.com/en/financial-news/hsbc-absorb-hang-seng-investment-arm-first-major-post-buyout-integration",
+       "published": "2026-12-21T11:40:14.000Z",
+       "score": 0.0,
+       "summary": "Neutral — the integration may reduce costs, but the report gives no estimate of its impact on HSBC’s shares."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Goldman Sachs: Cuts HSBC Holdings (00005.HK) target price to HK$188, maintains \"Buy\" rating; deposit competition in focus",
+       "url": "https://gmteight.com/flash/detail/1578753",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Goldman Sachs maintains a “Buy” rating, though it trimmed its target price to HK$188 amid deposit competition concerns."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Goldman Sachs: Adjusts HSBC Holdings (00005.HK) target price to HK$192, maintains \"Buy\" rating, expects slower growth in non-banking net interest income in the third quarter.",
+       "url": "https://www.gmt8press.com/flash/detail/1550885",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Goldman Sachs maintains its Buy rating and expects HSBC’s third-quarter core pre-tax profit to exceed market expectations, despite slower non-banking net interest income growth."
+      }
+     ]
+    },
+    {
+     "ticker": "3690.HK",
+     "code": "03690",
+     "name": "Meituan",
+     "price": 71.4000015258789,
+     "price_date": "2026-12-24",
+     "change_1d": 0.006342559506591572,
+     "mentions": 5,
+     "by_source": {
+      "telegram": 5
+     },
+     "social_sent": 0.050702074933800176,
+     "recent_sent": 0.0,
+     "news_sent": 0.75,
+     "score": 0.2604914524536601,
+     "direction": "Bullish",
+     "momentum": "Fading",
+     "pos_posts": 1,
+     "neg_posts": 0,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.004077503853852206,
+      "price": 71.10946048813804,
+      "ret_price_model": -0.004077503853852206,
+      "ret_sent_model": -0.0037850506808385547,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        69.9,
+        1
+       ],
+       [
+        68.825,
+        2
+       ],
+       [
+        66.5,
+        1
+       ]
+      ],
+      "resistance": [
+       [
+        72.975,
+        4
+       ],
+       [
+        74.625,
+        2
+       ],
+       [
+        77.9,
+        1
+       ]
+      ],
+      "pivot": {
+       "P": 70.9667,
+       "R1": 72.4333,
+       "S1": 69.4833,
+       "R2": 73.9167,
+       "S2": 68.0167
+      },
+      "atr": 2.5857146126883372
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 55.94405930321912,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 71.7
+      },
+      {
+       "d": "2026-10-02",
+       "c": 70.2
+      },
+      {
+       "d": "2026-10-05",
+       "c": 70.65
+      },
+      {
+       "d": "2026-10-06",
+       "c": 70.8
+      },
+      {
+       "d": "2026-10-07",
+       "c": 70.15
+      },
+      {
+       "d": "2026-10-08",
+       "c": 69.4
+      },
+      {
+       "d": "2026-10-09",
+       "c": 71.5
+      },
+      {
+       "d": "2026-10-12",
+       "c": 71.8
+      },
+      {
+       "d": "2026-10-13",
+       "c": 72.3
+      },
+      {
+       "d": "2026-10-14",
+       "c": 77.1
+      },
+      {
+       "d": "2026-10-15",
+       "c": 75.45
+      },
+      {
+       "d": "2026-10-16",
+       "c": 75.7
+      },
+      {
+       "d": "2026-10-20",
+       "c": 76.1
+      },
+      {
+       "d": "2026-10-21",
+       "c": 74.7
+      },
+      {
+       "d": "2026-10-22",
+       "c": 71.3
+      },
+      {
+       "d": "2026-10-23",
+       "c": 71.65
+      },
+      {
+       "d": "2026-10-26",
+       "c": 74.05
+      },
+      {
+       "d": "2026-10-27",
+       "c": 71.85
+      },
+      {
+       "d": "2026-10-28",
+       "c": 71.2
+      },
+      {
+       "d": "2026-10-29",
+       "c": 69.2
+      },
+      {
+       "d": "2026-10-30",
+       "c": 71.6
+      },
+      {
+       "d": "2026-11-02",
+       "c": 73.05
+      },
+      {
+       "d": "2026-11-03",
+       "c": 74.35
+      },
+      {
+       "d": "2026-11-04",
+       "c": 75.2
+      },
+      {
+       "d": "2026-11-05",
+       "c": 80.3
+      },
+      {
+       "d": "2026-11-06",
+       "c": 80.4
+      },
+      {
+       "d": "2026-11-09",
+       "c": 75.15
+      },
+      {
+       "d": "2026-11-10",
+       "c": 75.5
+      },
+      {
+       "d": "2026-11-11",
+       "c": 72.85
+      },
+      {
+       "d": "2026-11-12",
+       "c": 72.1
+      },
+      {
+       "d": "2026-11-13",
+       "c": 69.8
+      },
+      {
+       "d": "2026-11-16",
+       "c": 71.55
+      },
+      {
+       "d": "2026-11-17",
+       "c": 70.5
+      },
+      {
+       "d": "2026-11-18",
+       "c": 70.15
+      },
+      {
+       "d": "2026-11-19",
+       "c": 67.55
+      },
+      {
+       "d": "2026-11-20",
+       "c": 66.5
+      },
+      {
+       "d": "2026-11-23",
+       "c": 66.4
+      },
+      {
+       "d": "2026-11-24",
+       "c": 64.2
+      },
+      {
+       "d": "2026-11-25",
+       "c": 61.45
+      },
+      {
+       "d": "2026-11-26",
+       "c": 62.7
+      },
+      {
+       "d": "2026-11-27",
+       "c": 67.85
+      },
+      {
+       "d": "2026-11-30",
+       "c": 69.05
+      },
+      {
+       "d": "2026-12-01",
+       "c": 66.15
+      },
+      {
+       "d": "2026-12-02",
+       "c": 66.5
+      },
+      {
+       "d": "2026-12-03",
+       "c": 64.95
+      },
+      {
+       "d": "2026-12-04",
+       "c": 63.95
+      },
+      {
+       "d": "2026-12-07",
+       "c": 66.05
+      },
+      {
+       "d": "2026-12-08",
+       "c": 67.8
+      },
+      {
+       "d": "2026-12-09",
+       "c": 67.2
+      },
+      {
+       "d": "2026-12-10",
+       "c": 67.75
+      },
+      {
+       "d": "2026-12-11",
+       "c": 71.9
+      },
+      {
+       "d": "2026-12-14",
+       "c": 71.7
+      },
+      {
+       "d": "2026-12-15",
+       "c": 70.45
+      },
+      {
+       "d": "2026-12-16",
+       "c": 68.95
+      },
+      {
+       "d": "2026-12-17",
+       "c": 68.05
+      },
+      {
+       "d": "2026-12-18",
+       "c": 67.35
+      },
+      {
+       "d": "2026-12-21",
+       "c": 69.25
+      },
+      {
+       "d": "2026-12-22",
+       "c": 68.35
+      },
+      {
+       "d": "2026-12-23",
+       "c": 70.95
+      },
+      {
+       "d": "2026-12-24",
+       "c": 71.4
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 1,
+       "sent": 0.25
+      },
+      {
+       "session": "next",
+       "mentions": 2,
+       "sent": 0.0
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-23T04:19:48Z",
+       "sent": 0.25,
+       "why": "+升 +新高 -跌",
+       "text": "恒指半日升477點　科指升2%\n\n港股連升4日，恒生指數高見22858點，升628點，創逾3星期新高。恒指中午收市報22707點，升477點，升幅2.15%，半日主板成交額逾1026億元。 科技指數報3617點，升幅2%。ATMXJ上升，騰訊升近5%，是升幅最大恒指及科指成份股；美團及阿里巴巴升近4%。 內房、汽車、資源和金融股向上。 部分內需股、人工智能大模型股向下，智譜急挫逾8%，連跌兩日。比亞迪電子和老鋪黃金逆市跌逾1%。 編輯：",
+       "url": "https://t.me/rthk_new_c/405273",
+       "views": 598,
+       "likes": 0
+      }
+     ],
+     "news": [
+      {
+       "title": "GMT EIGHT - Latest - CLSA: Maintains Meituan-W \"Outperform\" rating, target price HK$115",
+       "url": "https://gmteight.com/flash/detail/1633859",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — CLSA maintained its Outperform rating and HK$115 target after Meituan beat Q3 expectations, with improving delivery economics anticipated."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Meituan-W (03690.HK) rises nearly 5%; company proposes to issue RMB senior notes; Citi expects Q3 results to be broadly in line with market expectations.",
+       "url": "https://gmteight.com/flash/detail/1573888",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Meituan shares rose 3.91% to HK$74.45, while the company proposed issuing RMB senior notes."
+      },
+      {
+       "title": "GMT EIGHT - Latest - UBS: Maintains \"Buy\" rating on Meituan-W (03690.HK); changes in the in-store competition environment are positive",
+       "url": "https://gmteight.com/flash/detail/1622256",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — UBS maintains a Buy rating, citing a more favorable in-store competitive environment as Douyin Local Life prioritizes profitability."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Citi: Meituan-W (03690.HK) Q3 results expected to be broadly in line with expectations; maintains \"Buy\" rating and HK$120 target price",
+       "url": "https://gmteight.com/flash/detail/1573753",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Citi expects Meituan’s Q3 results to broadly meet expectations and maintains its Buy rating and HK$120 target price."
+      },
+      {
+       "title": "Weekly Recap | MEITUAN +3.03%, consensus target above spot | Longbridge",
+       "url": "https://longbridge.com/en/news/309771430",
+       "published": "2026-12-26T05:39:33.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Meituan rose 3.03% to HK$71.35, while UBS noted improving unit economics and more rational competition."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Meituan (03690.HK) plans to issue 5-year and 10-year RMB bonds, with initial price guidance in the 2.90% area and 3.60% area.",
+       "url": "https://www.gmt8press.com/flash/detail/1575799",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — The planned RMB bond issuance provides funding but, without details on its use or terms, offers no clear signal for Meituan shares."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Meituan-W (03690.HK): Proposed Issuance of RMB Senior Notes",
+       "url": "https://www.gmt8press.com/flash/detail/1573334",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — Meituan proposes an international offering of RMB senior notes, but the notice gives no details on terms or likely share-price impact."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Meituan-W (03690.HK) rises nearly 7% intraday as food delivery and instant retail competition shifts toward operational efficiency, with the company's profitability continuing to recover.",
+       "url": "https://gmteight.com/flash/detail/1555456",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Meituan shares rose nearly 7% intraday as investors responded to recovering profitability and a shift toward efficiency-focused competition."
+      }
+     ]
+    },
+    {
+     "ticker": "1810.HK",
+     "code": "01810",
+     "name": "Xiaomi",
+     "price": 25.219999313354492,
+     "price_date": "2026-12-24",
+     "change_1d": 0.021052572241020195,
+     "mentions": 5,
+     "by_source": {
+      "telegram": 5
+     },
+     "social_sent": 0.0,
+     "recent_sent": 0.0,
+     "news_sent": 0.75,
+     "score": 0.22499999999999998,
+     "direction": "Bullish",
+     "momentum": "Steady",
+     "pos_posts": 0,
+     "neg_posts": 0,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.0037850873082153963,
+      "price": 25.124719848341996,
+      "ret_price_model": -0.0037850873082153963,
+      "ret_sent_model": 1.8781742533044e-05,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        24.14,
+        2
+       ],
+       [
+        23.62,
+        3
+       ]
+      ],
+      "resistance": [
+       [
+        25.485,
+        4
+       ],
+       [
+        25.9,
+        1
+       ],
+       [
+        27.5067,
+        3
+       ]
+      ],
+      "pivot": {
+       "P": 24.8533,
+       "R1": 25.1867,
+       "S1": 24.3667,
+       "R2": 25.6733,
+       "S2": 24.0333
+      },
+      "atr": 0.7500002724783761
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 47.95468107333324,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 25.24
+      },
+      {
+       "d": "2026-10-02",
+       "c": 24.24
+      },
+      {
+       "d": "2026-10-05",
+       "c": 23.88
+      },
+      {
+       "d": "2026-10-06",
+       "c": 24.26
+      },
+      {
+       "d": "2026-10-07",
+       "c": 23.94
+      },
+      {
+       "d": "2026-10-08",
+       "c": 23.66
+      },
+      {
+       "d": "2026-10-09",
+       "c": 25.96
+      },
+      {
+       "d": "2026-10-12",
+       "c": 24.52
+      },
+      {
+       "d": "2026-10-13",
+       "c": 25.04
+      },
+      {
+       "d": "2026-10-14",
+       "c": 26.38
+      },
+      {
+       "d": "2026-10-15",
+       "c": 27.08
+      },
+      {
+       "d": "2026-10-16",
+       "c": 26.66
+      },
+      {
+       "d": "2026-10-20",
+       "c": 27.06
+      },
+      {
+       "d": "2026-10-21",
+       "c": 26.8
+      },
+      {
+       "d": "2026-10-22",
+       "c": 25.8
+      },
+      {
+       "d": "2026-10-23",
+       "c": 26.8
+      },
+      {
+       "d": "2026-10-26",
+       "c": 26.9
+      },
+      {
+       "d": "2026-10-27",
+       "c": 25.66
+      },
+      {
+       "d": "2026-10-28",
+       "c": 25.62
+      },
+      {
+       "d": "2026-10-29",
+       "c": 25.68
+      },
+      {
+       "d": "2026-10-30",
+       "c": 26.48
+      },
+      {
+       "d": "2026-11-02",
+       "c": 28.1
+      },
+      {
+       "d": "2026-11-03",
+       "c": 28.6
+      },
+      {
+       "d": "2026-11-04",
+       "c": 28.76
+      },
+      {
+       "d": "2026-11-05",
+       "c": 31.3
+      },
+      {
+       "d": "2026-11-06",
+       "c": 30.38
+      },
+      {
+       "d": "2026-11-09",
+       "c": 30.1
+      },
+      {
+       "d": "2026-11-10",
+       "c": 30.6
+      },
+      {
+       "d": "2026-11-11",
+       "c": 30.1
+      },
+      {
+       "d": "2026-11-12",
+       "c": 29.98
+      },
+      {
+       "d": "2026-11-13",
+       "c": 28.86
+      },
+      {
+       "d": "2026-11-16",
+       "c": 29.08
+      },
+      {
+       "d": "2026-11-17",
+       "c": 29.7
+      },
+      {
+       "d": "2026-11-18",
+       "c": 29.66
+      },
+      {
+       "d": "2026-11-19",
+       "c": 28.52
+      },
+      {
+       "d": "2026-11-20",
+       "c": 27.64
+      },
+      {
+       "d": "2026-11-23",
+       "c": 27.52
+      },
+      {
+       "d": "2026-11-24",
+       "c": 26.5
+      },
+      {
+       "d": "2026-11-25",
+       "c": 26.56
+      },
+      {
+       "d": "2026-11-26",
+       "c": 26.6
+      },
+      {
+       "d": "2026-11-27",
+       "c": 27.8
+      },
+      {
+       "d": "2026-11-30",
+       "c": 26.72
+      },
+      {
+       "d": "2026-12-01",
+       "c": 25.66
+      },
+      {
+       "d": "2026-12-02",
+       "c": 24.92
+      },
+      {
+       "d": "2026-12-03",
+       "c": 24.44
+      },
+      {
+       "d": "2026-12-04",
+       "c": 24.02
+      },
+      {
+       "d": "2026-12-07",
+       "c": 24.2
+      },
+      {
+       "d": "2026-12-08",
+       "c": 24.96
+      },
+      {
+       "d": "2026-12-09",
+       "c": 24.66
+      },
+      {
+       "d": "2026-12-10",
+       "c": 24.28
+      },
+      {
+       "d": "2026-12-11",
+       "c": 24.1
+      },
+      {
+       "d": "2026-12-14",
+       "c": 25.2
+      },
+      {
+       "d": "2026-12-15",
+       "c": 25.1
+      },
+      {
+       "d": "2026-12-16",
+       "c": 24.64
+      },
+      {
+       "d": "2026-12-17",
+       "c": 24.16
+      },
+      {
+       "d": "2026-12-18",
+       "c": 24.22
+      },
+      {
+       "d": "2026-12-21",
+       "c": 24.7
+      },
+      {
+       "d": "2026-12-22",
+       "c": 24.46
+      },
+      {
+       "d": "2026-12-23",
+       "c": 24.7
+      },
+      {
+       "d": "2026-12-24",
+       "c": 25.22
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 1,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 2,
+       "sent": 0.0
+      },
+      {
+       "session": "next",
+       "mentions": 2,
+       "sent": 0.0
+      }
+     ],
+     "top_posts": [],
+     "news": [
+      {
+       "title": "GMT EIGHT - Latest - Xiaomi's Hong Kong shares once rose over 8%; Citi says results are in line with expectations and smartphone business gross margin is expected to be stable.",
+       "url": "https://www.gmt8press.com/flash/detail/1626304",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Xiaomi shares rose nearly 8.2% after Citi said earnings met expectations and smartphone margins should remain stable."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Daiwa: Raises Xiaomi Group-W (01810.HK) target price to HK$35, anticipating improvement in smartphone business.",
+       "url": "https://www.gmt8press.com/flash/detail/1589173",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Daiwa raised its target price to HK$35, citing expected smartphone premiumization and margin improvement."
+      },
+      {
+       "title": "GMT EIGHT - Latest - HK Stock Movement | Xiaomi Group-W (01810.HK) Surges Over 6% in Early Trading; Xiaomi Pengcheng Sees Over 70,000 Locked Orders in First Month Since Launch",
+       "url": "https://www.gmt8press.com/flash/detail/1547962",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Xiaomi shares rose 6% in early trading, while its Pengcheng model reportedly received over 70,000 locked orders in its first month."
+      },
+      {
+       "title": "GMT EIGHT - Latest - UOB Kay Hian: Raises Xiaomi Group-W (01810) target price to HK$27.6; Pengcheng locked orders exceed 70,000 units",
+       "url": "https://www.gmt8press.com/flash/detail/1551568",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — UOB Kay Hian raised its target price to HK$27.6 after Pengcheng orders topped 70,000, though it kept a Hold rating."
+      },
+      {
+       "title": "Xiaomi boosts stake in EV battery maker CALB following Sunwoda deal - CnEVPost",
+       "url": "https://cnevpost.com/2026/12/24/xiaomi-boosts-stake-calb/",
+       "published": "2026-12-24T06:13:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Xiaomi’s increased CALB stake strengthens its battery supply-chain ties and supports its EV ambitions."
+      },
+      {
+       "title": "Weekly Recap | XIAOMI-W +2.35%, consensus target sits above… | Longbridge",
+       "url": "https://longbridge.com/en/news/309782268",
+       "published": "2026-12-26T08:15:11.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Xiaomi rose 2.35% for the week, and 31 institutions maintain a consensus buy rating with an average target above the current price."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Xiaomi Group-W (01810.HK) announced a share repurchase plan of HK$20 billion in the market.",
+       "url": "https://gmteight.com/flash/detail/1383443",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — Xiaomi’s HK$20 billion buyback may support shares, but the announcement alone doesn’t establish its broader financial impact."
+      },
+      {
+       "title": "GMT EIGHT - Latest - S&P: Affirms Xiaomi Group's (01810.HK) \"BBB\" long-term issuer credit rating; outlook revised to \"stable\"",
+       "url": "https://gmteight.com/flash/detail/1660865",
+       "published": "2026-12-26T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — S&P affirmed Xiaomi’s BBB rating but revised its outlook from positive to stable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "KR",
+   "name": "Korea (KRX)",
+   "currency": "KRW",
+   "sources": [
+    "naver",
+    "telegram"
+   ],
+   "tickers": [
+    {
+     "ticker": "005930.KS",
+     "code": "005930",
+     "name": "Samsung Electronics",
+     "price": 183700.0,
+     "price_date": "2026-12-24",
+     "change_1d": 0.016039823008849652,
+     "mentions": 3038,
+     "by_source": {
+      "naver": 3001,
+      "telegram": 37
+     },
+     "social_sent": 0.022369830359867022,
+     "recent_sent": 0.01151331680141404,
+     "news_sent": 0.25,
+     "score": 0.09065888125190691,
+     "direction": "Bullish",
+     "momentum": "Steady",
+     "pos_posts": 486,
+     "neg_posts": 396,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.004211760866911167,
+      "price": 182927.92656440233,
+      "ret_price_model": -0.004211760866911167,
+      "ret_sent_model": -0.0024990101673595952,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        179200.0,
+        1
+       ],
+       [
+        167850.0,
+        2
+       ]
+      ],
+      "resistance": [
+       [
+        187200.0,
+        1
+       ],
+       [
+        204000.0,
+        2
+       ],
+       [
+        210500.0,
+        1
+       ]
+      ],
+      "pivot": {
+       "P": 183433.3333,
+       "R1": 185266.6667,
+       "S1": 181866.6667,
+       "R2": 186833.3333,
+       "S2": 180033.3333
+      },
+      "atr": 7485.714285714285
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 47.687949148744686,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 268500.0
+      },
+      {
+       "d": "2026-10-01",
+       "c": 276000.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 276000.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 272000.0
+      },
+      {
+       "d": "2026-10-07",
+       "c": 268500.0
+      },
+      {
+       "d": "2026-10-08",
+       "c": 262000.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 250500.0
+      },
+      {
+       "d": "2026-10-13",
+       "c": 232000.0
+      },
+      {
+       "d": "2026-10-14",
+       "c": 232000.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 210000.0
+      },
+      {
+       "d": "2026-10-16",
+       "c": 215500.0
+      },
+      {
+       "d": "2026-10-19",
+       "c": 218000.0
+      },
+      {
+       "d": "2026-10-20",
+       "c": 211500.0
+      },
+      {
+       "d": "2026-10-21",
+       "c": 223500.0
+      },
+      {
+       "d": "2026-10-22",
+       "c": 214500.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 215500.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 213000.0
+      },
+      {
+       "d": "2026-10-27",
+       "c": 222000.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 242000.0
+      },
+      {
+       "d": "2026-10-29",
+       "c": 232000.0
+      },
+      {
+       "d": "2026-10-30",
+       "c": 225000.0
+      },
+      {
+       "d": "2026-11-02",
+       "c": 229000.0
+      },
+      {
+       "d": "2026-11-03",
+       "c": 219500.0
+      },
+      {
+       "d": "2026-11-04",
+       "c": 218000.0
+      },
+      {
+       "d": "2026-11-05",
+       "c": 201500.0
+      },
+      {
+       "d": "2026-11-06",
+       "c": 188700.0
+      },
+      {
+       "d": "2026-11-09",
+       "c": 189900.0
+      },
+      {
+       "d": "2026-11-10",
+       "c": 198900.0
+      },
+      {
+       "d": "2026-11-11",
+       "c": 206000.0
+      },
+      {
+       "d": "2026-11-12",
+       "c": 208000.0
+      },
+      {
+       "d": "2026-11-13",
+       "c": 206000.0
+      },
+      {
+       "d": "2026-11-16",
+       "c": 196800.0
+      },
+      {
+       "d": "2026-11-17",
+       "c": 190300.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 194700.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 196900.0
+      },
+      {
+       "d": "2026-11-20",
+       "c": 183100.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 177500.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 189400.0
+      },
+      {
+       "d": "2026-11-25",
+       "c": 170700.0
+      },
+      {
+       "d": "2026-11-26",
+       "c": 171300.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 179100.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 191700.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 193200.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 195500.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 201000.0
+      },
+      {
+       "d": "2026-12-04",
+       "c": 188800.0
+      },
+      {
+       "d": "2026-12-07",
+       "c": 185500.0
+      },
+      {
+       "d": "2026-12-08",
+       "c": 187000.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 182400.0
+      },
+      {
+       "d": "2026-12-10",
+       "c": 186900.0
+      },
+      {
+       "d": "2026-12-11",
+       "c": 175900.0
+      },
+      {
+       "d": "2026-12-14",
+       "c": 175500.0
+      },
+      {
+       "d": "2026-12-15",
+       "c": 171700.0
+      },
+      {
+       "d": "2026-12-16",
+       "c": 174000.0
+      },
+      {
+       "d": "2026-12-17",
+       "c": 179000.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 178100.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 185600.0
+      },
+      {
+       "d": "2026-12-22",
+       "c": 178900.0
+      },
+      {
+       "d": "2026-12-23",
+       "c": 180800.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 183700.0
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 3,
+       "sent": 0.0
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 12,
+       "sent": 0.1932
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 12,
+       "sent": 0.1386
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 5,
+       "sent": 0.2328
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 898,
+       "sent": 0.0257
+      },
+      {
+       "session": "next",
+       "mentions": 2108,
+       "sent": 0.0136
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-18T06:37:37Z",
+       "sent": 0.833,
+       "why": "+강세 +기대 +호재 +상승 +급등",
+       "text": "▶️광고. 제휴문의\nhttps://yeouidonews.com/contact/\n\n▶️전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n\n\n<12월 18일 보고서‧기사‧특징주>\n\n▶️보고서\n\nLG전자 : 신사업에 대한 윤곽이 보이기 시작(현대차)\nhttps://buly.kr/YhvHek\n\n한솔케미칼 환율 영향보다 물량 증가에 주목(현대차)\nhttps://buly.kr/7",
+       "url": "",
+       "views": 5550,
+       "likes": 1
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-24T05:46:17Z",
+       "sent": 0.667,
+       "why": "+매수 +상승",
+       "text": "안녕하세요, 한투증권 최건입니다.\n\n금일 로보틱스 업종이 상승하고 있습니다.\n현대차/LG그룹 중심으로 강한 매수세가 유입되는 것이 특징적입니다.\n\n코스닥 내에서도 네오오토(+14%), 디케이티(+9%), 한국피아이엠(+7%) 등이 상승하고 있습니다.\n\n삼성전자의 휴머노이드 공개에 따른 CES 2027 모멘텀이 현대차/LG그룹 및 밸류체인 기업들로 확산되는 모습입니다.\n\n현대차그룹도 기아와 보",
+       "url": "",
+       "views": 8190,
+       "likes": 9
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T01:24:19Z",
+       "sent": 0.75,
+       "why": "+오른다 +기대 +반등",
+       "text": "오전장, 반도체가 밀린 자리에 방산이 10% 넘게 올랐습니다\n\n코스피 5,205(-1.60%), 코스닥 751(-1.06%)\n\n미국 하원의 대중 AI 반도체 수출통제 법안 통과 여파로 SK하이닉스 -3.89%, 삼성전자 -2.91%로 반도체가 약합니다. \n\n대신 LIG디펜스앤에어로스페이스 +10.63%, 한국항공우주 +10.34%로 방산이 시장을 거슬러 오르고 있고, 현대차도 +1.75%로 ",
+       "url": "",
+       "views": 4660,
+       "likes": 6
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-23T06:31:17Z",
+       "sent": 0.75,
+       "why": "+기대 +수익 +상승",
+       "text": "▶️광고. 제휴문의\nhttps://yeouidonews.com/contact/\n\n▶️전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n\n\n<12월 23일 보고서‧기사‧특징주>\n\n▶️보고서\n현대모비스 : 이익과 멀티플의 동반 상승(NH)\n-로보틱스 사업 구체화가 밸류에이션 확장을 이끌 것으로 전망\nhttps://m.nhsec.com/c/0y0fu\n\n시지메드텍 : ECM ",
+       "url": "",
+       "views": 3490,
+       "likes": 6
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T06:34:52Z",
+       "sent": 0.75,
+       "why": "+반등 +매수 +수익",
+       "text": "▶️광고. 제휴문의\nhttps://yeouidonews.com/contact/\n\n▶️전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n\n\n<12월 22일 보고서‧기사‧특징주>\n\n▶️보고서\nCES 2027 체크포인트 세가지: 로봇의 두뇌, 손, 관제탑(NH)\nAI 칩부터 로봇 하드웨어, 운영 플랫폼까지\n https://m.nhsec.com/c/obe1j\n\n인터넷; 네오클",
+       "url": "",
+       "views": 3880,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T03:05:08Z",
+       "sent": 0.5,
+       "why": "+최고",
+       "text": "✅ [단독] 삼성전자 로봇손, CES 2027 최고혁신상\n\nhttps://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
+       "url": "",
+       "views": 14800,
+       "likes": 54
+      }
+     ],
+     "news": [
+      {
+       "title": "GMT EIGHT - Latest - Morgan Stanley maintains the overweight rating for SK Hynix and Samsung Electronics.",
+       "url": "https://gmteight.com/flash/detail/1504319",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Morgan Stanley maintains an overweight rating and sets a 381,000-won target, citing AI-driven demand, though it expects the storage cycle to enter its later stages by Q4 2026."
+      },
+      {
+       "title": "Samsung Electronics maps out semiconductor strategy for next year, targeting HBM leadership and foundry turnaround - The Herald Business",
+       "url": "https://biz.heraldcorp.com/article/10977970",
+       "published": "2026-12-23T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — planned HBM4 expansion and a foundry ramp-up could strengthen Samsung’s growth prospects, though execution remains uncertain."
+      },
+      {
+       "title": "Samsung earnings outlook dims as analysts weigh chip stockpiling - CHOSUNBIZ",
+       "url": "https://biz.chosun.com/en/en-it/2026/12/23/WXIDPFX2NRBFZB5BACJRN237HE/",
+       "published": "2026-12-23T06:18:24.000Z",
+       "score": -1.0,
+       "summary": "Bearish — falling fourth-quarter profit forecasts point to weaker near-term earnings, although some analysts attribute shipment cuts to inventory management ahead of an expected supply shortage."
+      },
+      {
+       "title": "GMT EIGHT - Latest -",
+       "url": "https://gmt8press.com/flash/detail/1553359",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Samsung shares fell for a fifth straight session amid investor doubts about the sustainability of chip-sector earnings."
+      },
+      {
+       "title": "Samsung Q4 Operating Profit Forecast Cut by 7.5 Trillion Won: Share Drop a Buying Opportunity - First-Class Business Newspaper Financial News",
+       "url": "https://en.fnnews.com/news/202612220830164243",
+       "published": "2026-12-21T23:33:24.000Z",
+       "score": 1.0,
+       "summary": "Bullish — an analyst sees the share-price decline as a buying opportunity, maintaining a Buy rating and 300,000-won target despite a lower Q4 profit forecast."
+      },
+      {
+       "title": "Why Samsung and SK hynix Stocks Are Falling: KOSPI and US Export Controls",
+       "url": "https://www.vlsi.kr/en/samsung-sk-hynix-stock-falling-kospi-export-controls-en/",
+       "published": "2026-12-22T17:02:12.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Samsung Electronics fell 3.61% as investors reacted to the US export-controls bill and a broader KOSPI decline."
+      },
+      {
+       "title": "SamsungElectronics: Low Probability of Memory Supply Glut—IBK - EDAILY",
+       "url": "https://en.edaily.co.kr/news/eda202612235116/",
+       "published": "2026-12-22T23:39:14.000Z",
+       "score": 1.0,
+       "summary": "Bullish — IBK maintained its Buy rating and 350,000-won target, saying AI-driven memory demand should outpace supply despite concerns about data-center growth."
+      },
+      {
+       "title": "GMT EIGHT - Latest - Goldman Sachs: It is expected that the tight storage supply will continue until 2028, raising target prices for SK Hynix and Samsung Electronics.",
+       "url": "https://gmteight.com/flash/detail/1393177",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Goldman Sachs expects tight memory supply through 2028, supporting profitability and raising Samsung Electronics’ target price."
+      }
+     ]
+    },
+    {
+     "ticker": "000660.KS",
+     "code": "000660",
+     "name": "SK hynix",
+     "price": 1178000.0,
+     "price_date": "2026-12-24",
+     "change_1d": 0.000849617672047609,
+     "mentions": 3026,
+     "by_source": {
+      "naver": 3000,
+      "telegram": 26
+     },
+     "social_sent": 0.03397069766980201,
+     "recent_sent": 0.019629804729049828,
+     "news_sent": 0.5,
+     "score": 0.1737794883688614,
+     "direction": "Bullish",
+     "momentum": "Steady",
+     "pos_posts": 570,
+     "neg_posts": 401,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": 0.0003230310387704097,
+      "price": 1178380.592031882,
+      "ret_price_model": 0.0003230310387704097,
+      "ret_sent_model": 0.0019941099024347714,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        1171000.0,
+        1
+       ],
+       [
+        1094000.0,
+        3
+       ],
+       [
+        1022000.0,
+        1
+       ]
+      ],
+      "resistance": [
+       [
+        1212000.0,
+        1
+       ],
+       [
+        1267000.0,
+        1
+       ],
+       [
+        1319333.3333,
+        3
+       ]
+      ],
+      "pivot": {
+       "P": 1185666.6667,
+       "R1": 1200333.3333,
+       "S1": 1163333.3333,
+       "R2": 1222666.6667,
+       "S2": 1148666.6667
+      },
+      "atr": 70214.28571428571
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 46.18394381107037,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 1776000.0
+      },
+      {
+       "d": "2026-10-01",
+       "c": 1833000.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 1841000.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 1773000.0
+      },
+      {
+       "d": "2026-10-07",
+       "c": 1723000.0
+      },
+      {
+       "d": "2026-10-08",
+       "c": 1681000.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 1605000.0
+      },
+      {
+       "d": "2026-10-13",
+       "c": 1443000.0
+      },
+      {
+       "d": "2026-10-14",
+       "c": 1419000.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 1262000.0
+      },
+      {
+       "d": "2026-10-16",
+       "c": 1272000.0
+      },
+      {
+       "d": "2026-10-19",
+       "c": 1277000.0
+      },
+      {
+       "d": "2026-10-20",
+       "c": 1223000.0
+      },
+      {
+       "d": "2026-10-21",
+       "c": 1294000.0
+      },
+      {
+       "d": "2026-10-22",
+       "c": 1223000.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 1277000.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 1275000.0
+      },
+      {
+       "d": "2026-10-27",
+       "c": 1341000.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 1487000.0
+      },
+      {
+       "d": "2026-10-29",
+       "c": 1526000.0
+      },
+      {
+       "d": "2026-10-30",
+       "c": 1418000.0
+      },
+      {
+       "d": "2026-11-02",
+       "c": 1472000.0
+      },
+      {
+       "d": "2026-11-03",
+       "c": 1398000.0
+      },
+      {
+       "d": "2026-11-04",
+       "c": 1396000.0
+      },
+      {
+       "d": "2026-11-05",
+       "c": 1264000.0
+      },
+      {
+       "d": "2026-11-06",
+       "c": 1132000.0
+      },
+      {
+       "d": "2026-11-09",
+       "c": 1136000.0
+      },
+      {
+       "d": "2026-11-10",
+       "c": 1212000.0
+      },
+      {
+       "d": "2026-11-11",
+       "c": 1277000.0
+      },
+      {
+       "d": "2026-11-12",
+       "c": 1254000.0
+      },
+      {
+       "d": "2026-11-13",
+       "c": 1216000.0
+      },
+      {
+       "d": "2026-11-16",
+       "c": 1120000.0
+      },
+      {
+       "d": "2026-11-17",
+       "c": 1098000.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 1144000.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 1183000.0
+      },
+      {
+       "d": "2026-11-20",
+       "c": 1113000.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 1085000.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 1158000.0
+      },
+      {
+       "d": "2026-11-25",
+       "c": 1030000.0
+      },
+      {
+       "d": "2026-11-26",
+       "c": 1053000.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 1110000.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 1237000.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 1260000.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 1291000.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 1337000.0
+      },
+      {
+       "d": "2026-12-04",
+       "c": 1253000.0
+      },
+      {
+       "d": "2026-12-07",
+       "c": 1234000.0
+      },
+      {
+       "d": "2026-12-08",
+       "c": 1270000.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 1229000.0
+      },
+      {
+       "d": "2026-12-10",
+       "c": 1268000.0
+      },
+      {
+       "d": "2026-12-11",
+       "c": 1165000.0
+      },
+      {
+       "d": "2026-12-14",
+       "c": 1191000.0
+      },
+      {
+       "d": "2026-12-15",
+       "c": 1155000.0
+      },
+      {
+       "d": "2026-12-16",
+       "c": 1176000.0
+      },
+      {
+       "d": "2026-12-17",
+       "c": 1224000.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 1225000.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 1247000.0
+      },
+      {
+       "d": "2026-12-22",
+       "c": 1182000.0
+      },
+      {
+       "d": "2026-12-23",
+       "c": 1177000.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 1178000.0
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-21",
+       "mentions": 6,
+       "sent": 0.0963
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 11,
+       "sent": 0.097
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 2,
+       "sent": 0.1477
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 1375,
+       "sent": 0.0447
+      },
+      {
+       "session": "next",
+       "mentions": 1632,
+       "sent": 0.0242
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T01:24:19Z",
+       "sent": 0.75,
+       "why": "+오른다 +기대 +반등",
+       "text": "오전장, 반도체가 밀린 자리에 방산이 10% 넘게 올랐습니다\n\n코스피 5,205(-1.60%), 코스닥 751(-1.06%)\n\n미국 하원의 대중 AI 반도체 수출통제 법안 통과 여파로 SK하이닉스 -3.89%, 삼성전자 -2.91%로 반도체가 약합니다. \n\n대신 LIG디펜스앤에어로스페이스 +10.63%, 한국항공우주 +10.34%로 방산이 시장을 거슬러 오르고 있고, 현대차도 +1.75%로 ",
+       "url": "",
+       "views": 4660,
+       "likes": 6
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T08:08:32Z",
+       "sent": 0.857,
+       "why": "+기대 +반등 +매수 +수익 +상승 +급등",
+       "text": "[Global ETF] ETF 트렌드 & 포트폴리오: 연말 리밸런싱 수혜 기대와 섹터 무게중심 다변화\n▶️ 하나 Global ETF 박승진(T.3771-7761)\n▶️ 자료: https://buly.kr/5UL9x2W\n▶️ 텔레그램: https://t.me/globaletfi\n\n- 이번 주는 글로벌 연기금의 연말 리밸런싱에 따른 매수세 유입과 미국 증시의 추가 반등 가능성에 주목. JPMor",
+       "url": "",
+       "views": 1190,
+       "likes": 0
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-23T22:41:48Z",
+       "sent": 0.667,
+       "why": "+상한가 +호재",
+       "text": "켁 투자공시대호재맞죠?\nAI 펀드13조투자 ㄷㄷ상한가맞나요??",
+       "url": "https://stock.naver.com/domestic/stock/000660/discussion/434275891",
+       "views": 1948,
+       "likes": 42
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-27T13:04:32Z",
+       "sent": 0.75,
+       "why": "+반등 +호재 +급등",
+       "text": "SK하이닉스 HBM4E 최초양산 호재!! 급등할까?? \nsk하이닉스 hbm4e 최초 양산소식\n내일 주가 반영될까?!\n주가 호재에 반등!! 130만원 갈까\nhttps://blog.naver.com/wjdxor54/224532357441",
+       "url": "https://stock.naver.com/domestic/stock/000660/discussion/434347484",
+       "views": 319,
+       "likes": 24
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-27T02:29:48Z",
+       "sent": 0.667,
+       "why": "+상한가 +가즈아",
+       "text": "내일 상한가\n한번 가즈아~",
+       "url": "https://stock.naver.com/domestic/stock/000660/discussion/434343898",
+       "views": 30,
+       "likes": 36
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-27T10:00:05Z",
+       "sent": 0.667,
+       "why": "+호재 +매수",
+       "text": "내일은 왠지 반도체가 핫할 것 같아…\n닉스 호재는 세계최초 HBMe 개발 및 양산 시작\n삼전 호재는 고배당금 수령을 위한 강한 매수세",
+       "url": "https://stock.naver.com/domestic/stock/000660/discussion/434346374",
+       "views": 253,
+       "likes": 22
+      }
+     ],
+     "news": [
+      {
+       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies By Reuters",
+       "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+       "published": "2026-12-26T00:00:00.000Z",
+       "score": 0.0,
+       "summary": "Neutral — HBM4E production strengthens SK hynix’s position, but the report gives no customer shipment timeline or expected sales impact."
+      },
+      {
+       "title": "SK Hynix says it will invest $10 billion in AI, semiconductors By Reuters",
+       "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+       "published": "2026-12-23T22:49:54.000Z",
+       "score": 0.0,
+       "summary": "Neutral — The $10 billion AI investment signals growth ambitions, but SK Hynix disclosed no specific targets or expected returns."
+      },
+      {
+       "title": "SK hynix Starts World's First HBM4E Output, 8-Layer First - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first",
+       "published": "2026-12-27T08:24:47.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Early HBM4E mass production could help SK hynix secure major customer orders and reinforce its lead in high-bandwidth memory."
+      },
+      {
+       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+       "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+       "published": "2026-12-27T01:09:50.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Early HBM4E production could strengthen SK hynix’s position with AI-chip customers amid intensifying Samsung competition."
+      },
+      {
+       "title": "SK Hynix To Invest $10 Bln In AI, Semiconductor Fund",
+       "url": "https://www.rttnews.com/3725380/sk-hynix-to-invest-10-bln-in-ai-semiconductor-fund.aspx",
+       "published": "2026-12-24T06:28:41.000Z",
+       "score": 1.0,
+       "summary": "Bullish — SK hynix plans to invest $10 billion in an AI and semiconductor fund, positioning it to benefit from long-term industry growth."
+      },
+      {
+       "title": "GMT EIGHT - Latest - U.S. Stocks in Motion | Memory chip stocks broadly rise; SK Hynix (SKHY.US) surges nearly 10% after earnings.",
+       "url": "https://gmt8press.com/flash/detail/1579871",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — SK hynix shares surged nearly 10% after record quarterly revenue and operating profit beat expectations."
+      },
+      {
+       "title": "Why is SK Hynix stock dropping today? By Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-dropping-today-93CH-5099496",
+       "published": "2026-12-22T05:06:54.000Z",
+       "score": -1.0,
+       "summary": "Bearish — U.S. export-control legislation and reports of Chinese buyers seeking to cut or renegotiate chip orders weighed on SK hynix shares."
+      },
+      {
+       "title": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
+       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262360002-skhynix-skhy-ai-semiconductors-kospi-tradingkey",
+       "published": "2026-12-24T02:15:47.000Z",
+       "score": 1.0,
+       "summary": "Bullish — SK Hynix shares rose over 2% after it announced a $10 billion investment in AI, semiconductors, and data centers."
+      }
+     ]
+    },
+    {
+     "ticker": "005380.KS",
+     "code": "005380",
+     "name": "Hyundai Motor",
+     "price": 326500.0,
+     "price_date": "2026-12-24",
+     "change_1d": 0.03159557661927326,
+     "mentions": 2737,
+     "by_source": {
+      "naver": 2713,
+      "telegram": 24
+     },
+     "social_sent": 0.06692424299336647,
+     "recent_sent": 0.055849827486312766,
+     "news_sent": 0.625,
+     "score": 0.23434697009535652,
+     "direction": "Bullish",
+     "momentum": "Steady",
+     "pos_posts": 632,
+     "neg_posts": 310,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.018471889136540992,
+      "price": 320524.2894421145,
+      "ret_price_model": -0.018471889136540992,
+      "ret_sent_model": -0.016256945961294858,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        326000.0,
+        2
+       ],
+       [
+        308750.0,
+        2
+       ],
+       [
+        296000.0,
+        1
+       ]
+      ],
+      "resistance": [
+       [
+        358000.0,
+        1
+       ],
+       [
+        374500.0,
+        1
+       ],
+       [
+        395000.0,
+        1
+       ]
+      ],
+      "pivot": {
+       "P": 326666.6667,
+       "R1": 337833.3333,
+       "S1": 315333.3333,
+       "R2": 349166.6667,
+       "S2": 304166.6667
+      },
+      "atr": 15107.142857142857
+     },
+     "position": {
+      "side": "Flat",
+      "reason": "model and crowd do not agree strongly enough"
+     },
+     "rsi": 71.13236402942749,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 345000.0
+      },
+      {
+       "d": "2026-10-01",
+       "c": 349000.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 346500.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 348000.0
+      },
+      {
+       "d": "2026-10-07",
+       "c": 336000.0
+      },
+      {
+       "d": "2026-10-08",
+       "c": 324500.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 320000.0
+      },
+      {
+       "d": "2026-10-13",
+       "c": 315000.0
+      },
+      {
+       "d": "2026-10-14",
+       "c": 313500.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 295500.0
+      },
+      {
+       "d": "2026-10-16",
+       "c": 312000.0
+      },
+      {
+       "d": "2026-10-19",
+       "c": 326000.0
+      },
+      {
+       "d": "2026-10-20",
+       "c": 310000.0
+      },
+      {
+       "d": "2026-10-21",
+       "c": 309500.0
+      },
+      {
+       "d": "2026-10-22",
+       "c": 301500.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 295500.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 288000.0
+      },
+      {
+       "d": "2026-10-27",
+       "c": 290500.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 296000.0
+      },
+      {
+       "d": "2026-10-29",
+       "c": 292500.0
+      },
+      {
+       "d": "2026-10-30",
+       "c": 282000.0
+      },
+      {
+       "d": "2026-11-02",
+       "c": 287000.0
+      },
+      {
+       "d": "2026-11-03",
+       "c": 277500.0
+      },
+      {
+       "d": "2026-11-04",
+       "c": 283500.0
+      },
+      {
+       "d": "2026-11-05",
+       "c": 293500.0
+      },
+      {
+       "d": "2026-11-06",
+       "c": 279500.0
+      },
+      {
+       "d": "2026-11-09",
+       "c": 271500.0
+      },
+      {
+       "d": "2026-11-10",
+       "c": 275000.0
+      },
+      {
+       "d": "2026-11-11",
+       "c": 272500.0
+      },
+      {
+       "d": "2026-11-12",
+       "c": 266500.0
+      },
+      {
+       "d": "2026-11-13",
+       "c": 269500.0
+      },
+      {
+       "d": "2026-11-16",
+       "c": 265500.0
+      },
+      {
+       "d": "2026-11-17",
+       "c": 259000.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 267000.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 267500.0
+      },
+      {
+       "d": "2026-11-20",
+       "c": 255000.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 247500.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 275000.0
+      },
+      {
+       "d": "2026-11-25",
+       "c": 269500.0
+      },
+      {
+       "d": "2026-11-26",
+       "c": 259000.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 269000.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 282000.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 280000.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 273500.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 280000.0
+      },
+      {
+       "d": "2026-12-04",
+       "c": 269500.0
+      },
+      {
+       "d": "2026-12-07",
+       "c": 268000.0
+      },
+      {
+       "d": "2026-12-08",
+       "c": 270500.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 274500.0
+      },
+      {
+       "d": "2026-12-10",
+       "c": 278000.0
+      },
+      {
+       "d": "2026-12-11",
+       "c": 271500.0
+      },
+      {
+       "d": "2026-12-14",
+       "c": 271000.0
+      },
+      {
+       "d": "2026-12-15",
+       "c": 269000.0
+      },
+      {
+       "d": "2026-12-16",
+       "c": 266000.0
+      },
+      {
+       "d": "2026-12-17",
+       "c": 265000.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 272500.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 314000.0
+      },
+      {
+       "d": "2026-12-22",
+       "c": 316000.0
+      },
+      {
+       "d": "2026-12-23",
+       "c": 316500.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 326500.0
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 244,
+       "sent": 0.1181
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 872,
+       "sent": 0.0888
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 727,
+       "sent": 0.0501
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 291,
+       "sent": 0.0301
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 379,
+       "sent": 0.0583
+      },
+      {
+       "session": "next",
+       "mentions": 224,
+       "sent": 0.0534
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-18T06:37:37Z",
+       "sent": 0.833,
+       "why": "+강세 +기대 +호재 +상승 +급등",
+       "text": "▶️광고. 제휴문의\nhttps://yeouidonews.com/contact/\n\n▶️전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n\n\n<12월 18일 보고서‧기사‧특징주>\n\n▶️보고서\n\nLG전자 : 신사업에 대한 윤곽이 보이기 시작(현대차)\nhttps://buly.kr/YhvHek\n\n한솔케미칼 환율 영향보다 물량 증가에 주목(현대차)\nhttps://buly.kr/7",
+       "url": "",
+       "views": 5550,
+       "likes": 1
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-24T05:46:17Z",
+       "sent": 0.667,
+       "why": "+매수 +상승",
+       "text": "안녕하세요, 한투증권 최건입니다.\n\n금일 로보틱스 업종이 상승하고 있습니다.\n현대차/LG그룹 중심으로 강한 매수세가 유입되는 것이 특징적입니다.\n\n코스닥 내에서도 네오오토(+14%), 디케이티(+9%), 한국피아이엠(+7%) 등이 상승하고 있습니다.\n\n삼성전자의 휴머노이드 공개에 따른 CES 2027 모멘텀이 현대차/LG그룹 및 밸류체인 기업들로 확산되는 모습입니다.\n\n현대차그룹도 기아와 보",
+       "url": "",
+       "views": 8190,
+       "likes": 9
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T01:24:19Z",
+       "sent": 0.75,
+       "why": "+오른다 +기대 +반등",
+       "text": "오전장, 반도체가 밀린 자리에 방산이 10% 넘게 올랐습니다\n\n코스피 5,205(-1.60%), 코스닥 751(-1.06%)\n\n미국 하원의 대중 AI 반도체 수출통제 법안 통과 여파로 SK하이닉스 -3.89%, 삼성전자 -2.91%로 반도체가 약합니다. \n\n대신 LIG디펜스앤에어로스페이스 +10.63%, 한국항공우주 +10.34%로 방산이 시장을 거슬러 오르고 있고, 현대차도 +1.75%로 ",
+       "url": "",
+       "views": 4660,
+       "likes": 6
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T04:58:55Z",
+       "sent": 0.75,
+       "why": "+오른다 +강세 +기대",
+       "text": "오후장에서는 비대면진료 기대로 헬스케어 섹터도 강세를 보이고 있습니다. 헬스케어 섹터 역시 지난주부터 꿈틀거리던 섹터입니다. (첨부 이미지는 지난주 종가 기준 강세섹터입니다)\n\n오후장 현재, \n\n생명과학: 토모큐브 +30%, 마크로젠 +29.98%, 큐리오시스 +29.95%, 지씨지놈 +25.67%\n\n자동차: 현대차 +12.39%, 기아 +7.37%로 오전 강세를 지키는 중\n\n우주항공과 국방",
+       "url": "",
+       "views": 3310,
+       "likes": 5
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-17T23:51:11Z",
+       "sent": 0.667,
+       "why": "+상향 +buy",
+       "text": "[현대차증권 전기전자/디스플레이 김종배]\nLG전자 BUY/TP 260,000원(유지/유지)\n신사업에 대한 윤곽이 보이기 시작 \n\n■ 투자포인트 및 결론\n- 대내외 불확실성 속에서 신규 Business Model을 도입하며 경기에 따른 변동성을 축소하는 과정에 있으며, 결국 Re-Rating의 핵심 요건은 AI에 대한 사업 과제의 증명임. 최근 Agentic AI의 도입이 가속화되면서 그 이후",
+       "url": "",
+       "views": 2920,
+       "likes": 0
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T22:58:38Z",
+       "sent": 0.5,
+       "why": "+buy",
+       "text": "[현대오토에버(307950/BUY) - 그룹 보안도 현대오토에버로 통한다]\n\n- AI Agent의 확산으로 사이버 해킹과 보안이 새로운 테마를 형성. LG엔솔, 현대캐피탈도 해킹 피해 발생으로 제조업과 현대차그룹도 자유롭지 않음.\n\n- 현재 현대차그룹의 보안은 제조 공정 및 관리 전산망에 중점되어 있으나, 스마트팩토리, SDV, 데이터센터, 로봇이 동시에 추진되면서 보안 투자도 확대 불가피.",
+       "url": "",
+       "views": 4960,
+       "likes": 0
+      }
+     ],
+     "news": [
+      {
+       "title": "Hyundai Hybrids Accelerate, Targeting 9% Operating Margin by 2030 - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/market/2026/12/27/hyundai-hybrids-accelerate-targeting-9-percent-operating",
+       "published": "2026-12-27T08:42:08.000Z",
+       "score": 1.0,
+       "summary": "Bullish — rising hybrid sales and cost-cutting plans support Hyundai’s higher operating-margin target, though tariffs and geopolitical uncertainty remain risks."
+      },
+      {
+       "title": "This Week's Bull: Hyundai Motor Shares Jump 20% on Robotics Hopes - MK",
+       "url": "https://www.mk.co.kr/en/stock/12242782",
+       "published": "2026-12-25T04:26:12.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Hyundai Motor shares rose nearly 20% in four trading days as investors welcomed its robotics and autonomous-driving prospects."
+      },
+      {
+       "title": "Hyundai Motor Group Shares Rally on Hopes for Robotics and Autonomous Driving ... Hyundai AutoEver Up 7% [Stock Now] - First-Class Business Newspaper Financial News",
+       "url": "https://en.fnnews.com/news/202612240930556354",
+       "published": "2026-12-24T00:50:07.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Hyundai Motor shares rose 5.85% amid optimism about the group’s robotics and autonomous-driving businesses ahead of CES 2027."
+      },
+      {
+       "title": "Hyundai Motor Jumps 5%, AutoEver 10% on Atlas-Robotaxi Video - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/market/2026/12/24/hyundai-motor-jumps-5-percent-autoever-10-percent-on-atlas",
+       "published": "2026-12-24T01:50:01.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Hyundai Motor rose 5.06% after a group video highlighted its Atlas robotics and driverless robotaxi ambitions."
+      },
+      {
+       "title": "“Hit 780,000 Won, Then Slid to 310,000 Won”... Hyundai Motor Company: Could Its Robotics Business Become a New Growth Engine? - MK",
+       "url": "https://www.mk.co.kr/en/stock/12241914",
+       "published": "2026-12-23T23:32:52.000Z",
+       "score": 0.0,
+       "summary": "Neutral — robotics and autonomous-driving optimism may support a rebound, but tariff costs and weaker auto-business profitability have weighed heavily on the shares."
+      },
+      {
+       "title": "Hyundai Motor Company Shares Soar 15% in One Day ... Why, Despite Falling Auto Parts Exports? - First-Class Business Newspaper Financial News",
+       "url": "https://en.fnnews.com/news/202612220848537763",
+       "published": "2026-12-21T23:55:12.000Z",
+       "score": 1.0,
+       "summary": "Bullish — expectations for humanoid-robot commercialization helped Hyundai Motor shares surge 15.2% in one day, despite weakness in auto-parts exports."
+      },
+      {
+       "title": "HyundaiMotor Stock Price Soars 20%… Will an “Atlas Rally” That Delights Retail Investors Happen? - EDAILY",
+       "url": "https://en.edaily.co.kr/news/eda202612225571/",
+       "published": "2026-12-22T07:58:59.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Hyundai Motor shares surged nearly 20% in three trading days on optimism about Atlas robots and expansion of its purpose-built vehicle business."
+      },
+      {
+       "title": "GMT EIGHT - Latest -",
+       "url": "https://gmteight.com/flash/detail/1583834",
+       "published": "2026-12-27T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Nomura Securities cut its Hyundai Motor target price from 520,000 won to 370,000 won."
+      }
+     ]
+    },
+    {
+     "ticker": "035420.KS",
+     "code": "035420",
+     "name": "NAVER",
+     "price": 158500.0,
+     "price_date": "2026-12-24",
+     "change_1d": 0.010841836734693855,
+     "mentions": 2333,
+     "by_source": {
+      "naver": 2146,
+      "telegram": 187
+     },
+     "social_sent": 0.036200825481806434,
+     "recent_sent": 0.04559756558024886,
+     "news_sent": -0.25,
+     "score": -0.04965942216273549,
+     "direction": "Neutral",
+     "momentum": "Steady",
+     "pos_posts": 405,
+     "neg_posts": 265,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.007172451813227733,
+      "price": 157367.23359998481,
+      "ret_price_model": -0.007172451813227733,
+      "ret_sent_model": -0.00630760983122024,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        145350.0,
+        2
+       ]
+      ],
+      "resistance": [
+       [
+        166850.0,
+        2
+       ],
+       [
+        171700.0,
+        3
+       ],
+       [
+        185950.0,
+        2
+       ]
+      ],
+      "pivot": {
+       "P": 159066.6667,
+       "R1": 160633.3333,
+       "S1": 156933.3333,
+       "R2": 162766.6667,
+       "S2": 155366.6667
+      },
+      "atr": 5242.857142857143
+     },
+     "position": {
+      "side": "Short",
+      "entry": 158500.0,
+      "stop": 166850.0,
+      "target": 145350.0,
+      "rr": 1.5748502994011977,
+      "reason": "forecast and sentiment point the same way"
+     },
+     "rsi": 46.25360430584066,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 193700.0
+      },
+      {
+       "d": "2026-10-01",
+       "c": 191200.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 192200.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 191100.0
+      },
+      {
+       "d": "2026-10-07",
+       "c": 189000.0
+      },
+      {
+       "d": "2026-10-08",
+       "c": 183800.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 180500.0
+      },
+      {
+       "d": "2026-10-13",
+       "c": 178000.0
+      },
+      {
+       "d": "2026-10-14",
+       "c": 179400.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 173600.0
+      },
+      {
+       "d": "2026-10-16",
+       "c": 180000.0
+      },
+      {
+       "d": "2026-10-19",
+       "c": 182900.0
+      },
+      {
+       "d": "2026-10-20",
+       "c": 178000.0
+      },
+      {
+       "d": "2026-10-21",
+       "c": 179500.0
+      },
+      {
+       "d": "2026-10-22",
+       "c": 176400.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 173600.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 174200.0
+      },
+      {
+       "d": "2026-10-27",
+       "c": 174300.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 178000.0
+      },
+      {
+       "d": "2026-10-29",
+       "c": 174900.0
+      },
+      {
+       "d": "2026-10-30",
+       "c": 172300.0
+      },
+      {
+       "d": "2026-11-02",
+       "c": 175400.0
+      },
+      {
+       "d": "2026-11-03",
+       "c": 169000.0
+      },
+      {
+       "d": "2026-11-04",
+       "c": 170800.0
+      },
+      {
+       "d": "2026-11-05",
+       "c": 184900.0
+      },
+      {
+       "d": "2026-11-06",
+       "c": 190200.0
+      },
+      {
+       "d": "2026-11-09",
+       "c": 187100.0
+      },
+      {
+       "d": "2026-11-10",
+       "c": 193000.0
+      },
+      {
+       "d": "2026-11-11",
+       "c": 194300.0
+      },
+      {
+       "d": "2026-11-12",
+       "c": 181800.0
+      },
+      {
+       "d": "2026-11-13",
+       "c": 172500.0
+      },
+      {
+       "d": "2026-11-16",
+       "c": 172900.0
+      },
+      {
+       "d": "2026-11-17",
+       "c": 170000.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 170300.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 168300.0
+      },
+      {
+       "d": "2026-11-20",
+       "c": 161600.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 150000.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 156100.0
+      },
+      {
+       "d": "2026-11-25",
+       "c": 159000.0
+      },
+      {
+       "d": "2026-11-26",
+       "c": 160200.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 163400.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 164200.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 164600.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 166200.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 169600.0
+      },
+      {
+       "d": "2026-12-04",
+       "c": 162200.0
+      },
+      {
+       "d": "2026-12-07",
+       "c": 161300.0
+      },
+      {
+       "d": "2026-12-08",
+       "c": 162900.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 163700.0
+      },
+      {
+       "d": "2026-12-10",
+       "c": 164500.0
+      },
+      {
+       "d": "2026-12-11",
+       "c": 159000.0
+      },
+      {
+       "d": "2026-12-14",
+       "c": 159600.0
+      },
+      {
+       "d": "2026-12-15",
+       "c": 155900.0
+      },
+      {
+       "d": "2026-12-16",
+       "c": 147700.0
+      },
+      {
+       "d": "2026-12-17",
+       "c": 149200.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 150900.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 156600.0
+      },
+      {
+       "d": "2026-12-22",
+       "c": 155800.0
+      },
+      {
+       "d": "2026-12-23",
+       "c": 156800.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 158500.0
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 333,
+       "sent": 0.0336
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 685,
+       "sent": 0.019
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 321,
+       "sent": 0.0301
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 262,
+       "sent": 0.0342
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 374,
+       "sent": 0.0636
+      },
+      {
+       "session": "next",
+       "mentions": 358,
+       "sent": 0.0493
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "telegram",
+       "ts": "2026-12-25T01:03:55Z",
+       "sent": 0.667,
+       "why": "+기대 +상승",
+       "text": "✅ 뉴욕증시, ’산타 랠리‘ 기대감 속 일제히 상승 마감\n\nhttps://n.news.naver.com/article/055/0001413024?sid=104",
+       "url": "",
+       "views": 17400,
+       "likes": 35
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-21T22:31:54Z",
+       "sent": 0.667,
+       "why": "+강세 +상승",
+       "text": "✅ [속보]뉴욕증시, 기술주 강세에 일제히 상승 마감\n\nhttps://n.news.naver.com/mnews/article/277/0005859348",
+       "url": "",
+       "views": 16700,
+       "likes": 15
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-23T22:29:36Z",
+       "sent": 0.667,
+       "why": "+강세 +상승",
+       "text": "✅ [속보] 뉴욕증시, 기술주 강세에 일제히 상승 마감…다우 5만선 회복\n\nhttps://n.news.naver.com/mnews/article/018/0006430354",
+       "url": "",
+       "views": 15300,
+       "likes": 18
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-18T06:37:37Z",
+       "sent": 0.833,
+       "why": "+강세 +기대 +호재 +상승 +급등",
+       "text": "▶️광고. 제휴문의\nhttps://yeouidonews.com/contact/\n\n▶️전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n\n\n<12월 18일 보고서‧기사‧특징주>\n\n▶️보고서\n\nLG전자 : 신사업에 대한 윤곽이 보이기 시작(현대차)\nhttps://buly.kr/YhvHek\n\n한솔케미칼 환율 영향보다 물량 증가에 주목(현대차)\nhttps://buly.kr/7",
+       "url": "",
+       "views": 5550,
+       "likes": 1
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-22T07:43:32Z",
+       "sent": 0.667,
+       "why": "+상향 +수익",
+       "text": "[마켓인]한기평, HK이노엔 등급전망 '긍정적' 상향…수익성 개선에 차입부담 완화\nhttps://naver.me/FEgEzkQd",
+       "url": "",
+       "views": 11000,
+       "likes": 8
+      },
+      {
+       "source": "telegram",
+       "ts": "2026-12-20T23:19:54Z",
+       "sent": -0.5,
+       "why": "-최저",
+       "text": "✅ [속보] 李대통령 지지율, 20%대 첫 진입…29.3%로 최저치 경신 [리얼미터]\n\nhttps://n.news.naver.com/mnews/article/011/0004694874",
+       "url": "",
+       "views": 11700,
+       "likes": 278
+      }
+     ],
+     "news": [
+      {
+       "title": "Naver and Kakao Stocks Fall as AI Assistants Threaten Ad Revenue",
+       "url": "https://www.chosun.com/english/industry-en/2026/12/21/PR44MIYPKBGBDOUWCJTC3YFWUQ/",
+       "published": "2026-12-20T15:36:27.000Z",
+       "score": -1.0,
+       "summary": "Bearish — NAVER shares fell 5.45% over four days amid concerns that AI assistants could cannibalize existing ad revenue."
+      },
+      {
+       "title": "NAVER Cloud Doubles Down on AI Factory and Defense AX - MK",
+       "url": "https://www.mk.co.kr/en/it/12242482",
+       "published": "2026-12-24T08:32:53.000Z",
+       "score": 0.0,
+       "summary": "Neutral — NAVER Cloud is shifting toward AI infrastructure and defense AI, but the article doesn’t establish how the change will affect NAVER’s shares."
+      },
+      {
+       "title": "[장중수급포착] NAVER, 외국인 5일 연속 순매수행진... 주가 +2.30%",
+       "url": "https://ir.newspim.com/news/view/20261224000368",
+       "published": "2026-12-24T01:15:00.000Z",
+       "score": 1.0,
+       "summary": "Bullish — NAVER was up 2.30% as foreign investors logged a fifth consecutive day of net buying."
+      },
+      {
+       "title": "S&P, 네이버 수익성 전망 낮춰…12조 부채 반영에 등급 하향 근접-인베스트조선",
+       "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880215.html",
+       "published": "2026-12-18T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — S&P cut its 2028 margin forecast and raised leverage to 1.4x, close to the 1.5x downgrade threshold, citing AI investment and weaker core-business profitability."
+      },
+      {
+       "title": "NAVER Earns AA Fair Trade Compliance Grade for Third Straight Year - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/business/2026/12/23/naver-earns-aa-fair-trade-compliance-grade-for-third",
+       "published": "2026-12-23T02:04:14.000Z",
+       "score": 0.0,
+       "summary": "Neutral — NAVER’s third consecutive AA fair-trade compliance grade is a positive governance signal, but the report gives no direct outlook on earnings or shares."
+      },
+      {
+       "title": "LS증권 \"네이버, 하반기 마진 부담 가중...목표가 29만3000원 하향\" - 서플",
+       "url": "https://supple.kr/news/cmxwx0mpz1zscztcel3y4h01v",
+       "published": "2026-12-21T06:50:01.000Z",
+       "score": -1.0,
+       "summary": "Bearish — LS증권은 하반기 투자·운영비로 마진 부담이 커질 것으로 보고 목표주가를 29만3000원으로 낮췄습니다."
+      },
+      {
+       "title": "NH투자證 \"네이버, 3분기 수익성 둔화 불가피…연내 핵심 고객사 계약 주목\" - 서플",
+       "url": "https://supple.kr/news/cmxwwnspy1z5xztcek7zjq2bm",
+       "published": "2026-12-21T06:40:02.000Z",
+       "score": 1.0,
+       "summary": "Bullish — NH Investment & Securities maintained its Buy rating and ₩320,000 target, citing expected AI data-center contracts, despite near-term profit pressure."
+      },
+      {
+       "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
+       "url": "https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears",
+       "published": "2026-12-19T04:45:51.000Z",
+       "score": -1.0,
+       "summary": "Bearish — NAVER shares fell over 7% amid concerns its AI assistant could reduce search activity and advertising revenue."
+      }
+     ]
+    },
+    {
+     "ticker": "035720.KS",
+     "code": "035720",
+     "name": "Kakao",
+     "price": 30900.0,
+     "price_date": "2026-12-24",
+     "change_1d": 0.006514657980456029,
+     "mentions": 435,
+     "by_source": {
+      "naver": 428,
+      "telegram": 7
+     },
+     "social_sent": 0.03997588143303588,
+     "recent_sent": 0.09250535331923297,
+     "news_sent": -0.375,
+     "score": -0.08451688299687488,
+     "direction": "Bearish",
+     "momentum": "Rising",
+     "pos_posts": 77,
+     "neg_posts": 45,
+     "pred": {
+      "session": "2026-12-28",
+      "ret": -0.007035416768358935,
+      "price": 30683.368561636118,
+      "ret_price_model": -0.007035416768358935,
+      "ret_sent_model": -0.007033349270709013,
+      "model": "price"
+     },
+     "levels": {
+      "support": [
+       [
+        30450.0,
+        3
+       ],
+       [
+        28433.3333,
+        3
+       ]
+      ],
+      "resistance": [
+       [
+        31962.5,
+        4
+       ],
+       [
+        32937.5,
+        4
+       ],
+       [
+        33675.0,
+        2
+       ]
+      ],
+      "pivot": {
+       "P": 31083.3333,
+       "R1": 31416.6667,
+       "S1": 30566.6667,
+       "R2": 31933.3333,
+       "S2": 30233.3333
+      },
+      "atr": 1246.4285714285713
+     },
+     "position": {
+      "side": "Short",
+      "entry": 30900.0,
+      "stop": 31962.5,
+      "target": 30450.0,
+      "rr": 0.4235294117647059,
+      "reason": "forecast and sentiment point the same way"
+     },
+     "rsi": 50.75110641668216,
+     "history": [
+      {
+       "d": "2026-09-30",
+       "c": 33550.0
+      },
+      {
+       "d": "2026-10-01",
+       "c": 33550.0
+      },
+      {
+       "d": "2026-10-02",
+       "c": 33450.0
+      },
+      {
+       "d": "2026-10-06",
+       "c": 33500.0
+      },
+      {
+       "d": "2026-10-07",
+       "c": 33050.0
+      },
+      {
+       "d": "2026-10-08",
+       "c": 32300.0
+      },
+      {
+       "d": "2026-10-12",
+       "c": 32000.0
+      },
+      {
+       "d": "2026-10-13",
+       "c": 31300.0
+      },
+      {
+       "d": "2026-10-14",
+       "c": 31700.0
+      },
+      {
+       "d": "2026-10-15",
+       "c": 31000.0
+      },
+      {
+       "d": "2026-10-16",
+       "c": 31850.0
+      },
+      {
+       "d": "2026-10-19",
+       "c": 32100.0
+      },
+      {
+       "d": "2026-10-20",
+       "c": 31550.0
+      },
+      {
+       "d": "2026-10-21",
+       "c": 30950.0
+      },
+      {
+       "d": "2026-10-22",
+       "c": 30350.0
+      },
+      {
+       "d": "2026-10-23",
+       "c": 29950.0
+      },
+      {
+       "d": "2026-10-26",
+       "c": 29550.0
+      },
+      {
+       "d": "2026-10-27",
+       "c": 29500.0
+      },
+      {
+       "d": "2026-10-28",
+       "c": 29800.0
+      },
+      {
+       "d": "2026-10-29",
+       "c": 29300.0
+      },
+      {
+       "d": "2026-10-30",
+       "c": 29450.0
+      },
+      {
+       "d": "2026-11-02",
+       "c": 29700.0
+      },
+      {
+       "d": "2026-11-03",
+       "c": 28800.0
+      },
+      {
+       "d": "2026-11-04",
+       "c": 29100.0
+      },
+      {
+       "d": "2026-11-05",
+       "c": 32200.0
+      },
+      {
+       "d": "2026-11-06",
+       "c": 32300.0
+      },
+      {
+       "d": "2026-11-09",
+       "c": 32100.0
+      },
+      {
+       "d": "2026-11-10",
+       "c": 32050.0
+      },
+      {
+       "d": "2026-11-11",
+       "c": 32000.0
+      },
+      {
+       "d": "2026-11-12",
+       "c": 31700.0
+      },
+      {
+       "d": "2026-11-13",
+       "c": 31700.0
+      },
+      {
+       "d": "2026-11-16",
+       "c": 32450.0
+      },
+      {
+       "d": "2026-11-17",
+       "c": 31700.0
+      },
+      {
+       "d": "2026-11-18",
+       "c": 31800.0
+      },
+      {
+       "d": "2026-11-19",
+       "c": 31900.0
+      },
+      {
+       "d": "2026-11-20",
+       "c": 31000.0
+      },
+      {
+       "d": "2026-11-23",
+       "c": 28950.0
+      },
+      {
+       "d": "2026-11-24",
+       "c": 30350.0
+      },
+      {
+       "d": "2026-11-25",
+       "c": 31000.0
+      },
+      {
+       "d": "2026-11-26",
+       "c": 30200.0
+      },
+      {
+       "d": "2026-11-27",
+       "c": 31050.0
+      },
+      {
+       "d": "2026-11-30",
+       "c": 31500.0
+      },
+      {
+       "d": "2026-12-01",
+       "c": 31000.0
+      },
+      {
+       "d": "2026-12-02",
+       "c": 31350.0
+      },
+      {
+       "d": "2026-12-03",
+       "c": 31750.0
+      },
+      {
+       "d": "2026-12-04",
+       "c": 30450.0
+      },
+      {
+       "d": "2026-12-07",
+       "c": 30850.0
+      },
+      {
+       "d": "2026-12-08",
+       "c": 31250.0
+      },
+      {
+       "d": "2026-12-09",
+       "c": 31200.0
+      },
+      {
+       "d": "2026-12-10",
+       "c": 32000.0
+      },
+      {
+       "d": "2026-12-11",
+       "c": 30350.0
+      },
+      {
+       "d": "2026-12-14",
+       "c": 31850.0
+      },
+      {
+       "d": "2026-12-15",
+       "c": 31300.0
+      },
+      {
+       "d": "2026-12-16",
+       "c": 29500.0
+      },
+      {
+       "d": "2026-12-17",
+       "c": 28950.0
+      },
+      {
+       "d": "2026-12-18",
+       "c": 29250.0
+      },
+      {
+       "d": "2026-12-21",
+       "c": 30350.0
+      },
+      {
+       "d": "2026-12-22",
+       "c": 30400.0
+      },
+      {
+       "d": "2026-12-23",
+       "c": 30700.0
+      },
+      {
+       "d": "2026-12-24",
+       "c": 30900.0
+      }
+     ],
+     "daily": [
+      {
+       "session": "2026-12-18",
+       "mentions": 91,
+       "sent": 0.0222
+      },
+      {
+       "session": "2026-12-21",
+       "mentions": 127,
+       "sent": 0.0224
+      },
+      {
+       "session": "2026-12-22",
+       "mentions": 60,
+       "sent": 0.0472
+      },
+      {
+       "session": "2026-12-23",
+       "mentions": 66,
+       "sent": 0.0201
+      },
+      {
+       "session": "2026-12-24",
+       "mentions": 63,
+       "sent": 0.0859
+      },
+      {
+       "session": "next",
+       "mentions": 28,
+       "sent": 0.0997
+      }
+     ],
+     "top_posts": [
+      {
+       "source": "naver",
+       "ts": "2026-12-26T08:51:25Z",
+       "sent": 0.8,
+       "why": "+최고 +상한가 +돌파 +급등",
+       "text": "인적분할 예비심사불합격+모두의AI+삼성구글동맹합류+엔비디아로봇협력+스테이블코인+카카오로보틱스+나스닥ADR+한한령해제-->초급등임박\n정부의 예비심사 미통과로 인적분할은 사실상 물건너갔다고 봐야지, 헐!\n그래서 정부의 예비심사 미통과로 2달 분할 일정을 연기한 것이었네.\n왜 2달 연기하는지 궁금했다.\n아래 인적분할 관련 유투브 최신 영상-->예비심사 미통과로 분할 일정을 연기한 것이라고 하는군요",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434341017",
+       "views": 488,
+       "likes": 11
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-21T18:13:59Z",
+       "sent": 0.75,
+       "why": "+올라 +수익 +상승",
+       "text": "카카오 인적 분할 변수?\n거래소 인적분할 결론 못내고 연회했으나\n미승인은 아니라는데~~\n* 인적분할 관련 주요 변수\n1. 카카오모빌리티 2대 주주 TPG가 1조 5,000억 원 규모 손해배상 청구 소송\n2. 카카오X의 지주사 순자산가치(NAV) 할인 가능성\n3. 카카오AI의 수익성 검증 부족\n결국 인적분할을 하던 안하던 AI 수익성에\n대한 의구심과 소송 등으로 본격적인 상승이 어려울 것 같고",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434159603",
+       "views": 759,
+       "likes": 14
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-22T07:36:58Z",
+       "sent": -0.667,
+       "why": "-손절 -매도",
+       "text": "무조건 참아야 이긴다\n기회는 또 옵니다\n나도 많은 손해를 보고 손절하고 얼마전 저점 기회에 사서 오늘 매도 4일 만에 주당 2000원 먹고 매도 간단히 5천 먹었습니다\n여러분도 기다리면 다음주 28또 옵니다\n30에 팔면됩니다\n요즘음 짤게 가지고 가야 합니다\n그리하다보면 안랩같은 기회옵니다",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434201969",
+       "views": 159,
+       "likes": 2
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-21T09:29:27Z",
+       "sent": 0.667,
+       "why": "+올라 +호재",
+       "text": "인적분할 좋음\n카카오 100개기준 카카오x61주 카카오ai38주 주식배당받음\n카카오ai상장시 특혜받음 상장할때 올라간다생각하면 좋다고본다\n카카오 x주주회사 역할을 할것으로봄\n카카오 ai출시는 호재\n근데 인적분할을 카카오 x100개에 카카오 ai20개주면 더좋잖아 이렇게 했다면 기존주주에게 힘이되었을텐데 너무아쉬운 분할인거 같다 이러게 공짜로줘야 카카오 주가가 올라가는거 아닌가?\n카카오 실적이",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434148510",
+       "views": 197,
+       "likes": 1
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-24T02:09:23Z",
+       "sent": 0.667,
+       "why": "+최고 +급등",
+       "text": "감히 내년의\n추천종목으로 올려봅니다.\n얼마남지않은 올한해고생했수다.\n조만간 아니면 거래정지후풀리면서\n내년엔따라오지도못할정도로 급등예상 내년이 최고의한해가됨을믿어의심치않습니다. 캐톡",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434294160",
+       "views": 305,
+       "likes": 11
+      },
+      {
+       "source": "naver",
+       "ts": "2026-12-18T04:24:33Z",
+       "sent": 0.8,
+       "why": "+최고 +상한가 +돌파 +급등",
+       "text": "모두의AI+삼성구글동맹합류+엔비디아로봇협력+스테이블 코인+카카오 로보틱스-->초급등 임박!!\n- 모두의 카카오+모두의 AI+삼성구글동맹합류+엔비디아로봇협력+카카오 모빌리티 미국 TPG지분 나스닥 ADR+스테이블 코인+AI분야 SCI논문-->초급등 임박!!\n- 카카오 '톡톡박사', 이틀 만에 누적 가입자 100만명 돌파\nhttps://www.yna.co.kr/view/AKR20261217137",
+       "url": "https://stock.naver.com/domestic/stock/035720/discussion/434060685",
+       "views": 78,
+       "likes": 4
+      }
+     ],
+     "news": [
+      {
+       "title": "Kakao Mobility steps away from 'Agri-Slala' crisis… 10 billion won investment: stop-loss selling? - MoneyToday",
+       "url": "https://www.mt.co.kr/en/tech/2026/12/27/2026122714542891849",
+       "published": "2026-12-27T07:00:33.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Kakao Mobility is ending its Daedong scooter service, and recovery of its ₩10 billion investment is uncertain."
+      },
+      {
+       "title": "Naver and Kakao Stocks Fall as AI Assistants Threaten Ad Revenue",
+       "url": "https://www.chosun.com/english/industry-en/2026/12/21/PR44MIYPKBGBDOUWCJTC3YFWUQ/",
+       "published": "2026-12-20T15:36:27.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Kakao shares fell 8.16% after its AI assistant launch, amid concerns that assistants could cannibalize existing advertising revenue."
+      },
+      {
+       "title": "Kakao Consolidates Webtoon, Web Novel Business Under Japan's Piccoma - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/business/2026/12/23/kakao-consolidates-webtoon-web-novel-business-under-japans",
+       "published": "2026-12-23T01:12:50.000Z",
+       "score": 0.0,
+       "summary": "Neutral — Kakao is consolidating its story business under Piccoma, but the article provides no clear impact on overall earnings or valuation."
+      },
+      {
+       "title": "카카오 주가 3만원선 회복…자사주 소각에도 인적분할 연기 ‘발목’ - 한국공정일보",
+       "url": "http://www.kjcnews.co.kr/news/articleView.html?idxno=943922",
+       "published": "2026-12-21T08:13:52.000Z",
+       "score": 0.0,
+       "summary": "Neutral — shares rebounded above ₩30,000, but delayed restructuring and doubts about AI profitability weigh on the outlook."
+      },
+      {
+       "title": "South Korea’s Kakao Pay partners with Coinbase on won-backed stablecoin initiative By Reuters",
+       "url": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
+       "published": "2026-12-21T04:47:38.000Z",
+       "score": 0.0,
+       "summary": "Neutral — The proposed stablecoin partnership could create new opportunities, but no launch timeline or financial impact has been disclosed."
+      },
+      {
+       "title": "몸값 높일 카드라더니 주가만 하락…정신아의 카카오 인적분할 난항 : 네이트 뉴스",
+       "url": "https://news.nate.com/view/20261224n26162",
+       "published": "2026-12-24T00:00:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — 인적분할 지연과 이해관계자 반발에 더해, 분할 후 지주사 할인과 AI 사업 성과에 대한 우려가 주가를 압박하고 있습니다."
+      },
+      {
+       "title": "Nextrade Expands Tradable Stocks to 630 in Q1, Adding Kakao and 89 Others - Seoul Economic Daily",
+       "url": "https://en.sedaily.com/market/2026/12/24/nextrade-expands-tradable-stocks-to-630-in-q1-adding-kakao",
+       "published": "2026-12-24T05:53:55.000Z",
+       "score": 1.0,
+       "summary": "Bullish — Kakao’s addition to Nextrade’s tradable-stock list could improve access to trading, though the article gives no evidence of a direct impact on its share price."
+      },
+      {
+       "title": "Kakao shares fall below 30,000 won despite W150b buyback - The Herald Business",
+       "url": "https://biz.heraldcorp.com/article/10974208",
+       "published": "2026-12-20T06:41:00.000Z",
+       "score": -1.0,
+       "summary": "Bearish — Shares fell below 30,000 won despite a 150 billion won buyback, as investor concerns over Kakao’s AI business and delayed spinoff persist."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "backtest": {
+  "scores": [
+   {
+    "model": "naive",
+    "n": 50,
+    "mae_pct": 1.9148332934342955,
+    "rmse_pct": 3.0224020778656184,
+    "direction_hit": null
+   },
+   {
+    "model": "price",
+    "n": 50,
+    "mae_pct": 2.111542371176118,
+    "rmse_pct": 3.1920760640813364,
+    "direction_hit": 0.38
+   },
+   {
+    "model": "sentiment",
+    "n": 50,
+    "mae_pct": 2.5731592343773144,
+    "rmse_pct": 3.8612872314096798,
+    "direction_hit": 0.32
+   }
+  ],
+  "rows": [
+   {
+    "ticker": "0700.HK",
+    "date": "2026-12-17",
+    "close": 342.0,
+    "actual_close": 341.0,
+    "y": -0.002928,
+    "naive": 0.0,
+    "price": -0.00124,
+    "sentiment": -0.00124,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "9988.HK",
+    "date": "2026-12-17",
+    "close": 82.0,
+    "actual_close": 81.449997,
+    "y": -0.00673,
+    "naive": 0.0,
+    "price": -0.000446,
+    "sentiment": -0.000446,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "3690.HK",
+    "date": "2026-12-17",
+    "close": 68.050003,
+    "actual_close": 67.349998,
+    "y": -0.01034,
+    "naive": 0.0,
+    "price": -0.002748,
+    "sentiment": -0.002748,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "1810.HK",
+    "date": "2026-12-17",
+    "close": 24.16,
+    "actual_close": 24.219999,
+    "y": 0.00248,
+    "naive": 0.0,
+    "price": -0.002341,
+    "sentiment": -0.002341,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "0005.HK",
+    "date": "2026-12-17",
+    "close": 117.199997,
+    "actual_close": 118.800003,
+    "y": 0.01356,
+    "naive": 0.0,
+    "price": 0.001001,
+    "sentiment": 0.001001,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "005930.KS",
+    "date": "2026-12-17",
+    "close": 179000.0,
+    "actual_close": 178100.0,
+    "y": -0.005041,
+    "naive": 0.0,
+    "price": -0.001121,
+    "sentiment": -0.001121,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "000660.KS",
+    "date": "2026-12-17",
+    "close": 1224000.0,
+    "actual_close": 1225000.0,
+    "y": 0.000817,
+    "naive": 0.0,
+    "price": -0.00059,
+    "sentiment": -0.00059,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "035420.KS",
+    "date": "2026-12-17",
+    "close": 149200.0,
+    "actual_close": 150900.0,
+    "y": 0.01133,
+    "naive": 0.0,
+    "price": 0.002371,
+    "sentiment": 0.002371,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "035720.KS",
+    "date": "2026-12-17",
+    "close": 28950.0,
+    "actual_close": 29250.0,
+    "y": 0.010309,
+    "naive": 0.0,
+    "price": 0.002189,
+    "sentiment": 0.002189,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "005380.KS",
+    "date": "2026-12-17",
+    "close": 265000.0,
+    "actual_close": 272500.0,
+    "y": 0.027909,
+    "naive": 0.0,
+    "price": 9e-05,
+    "sentiment": 9e-05,
+    "n_sent_train": 0
+   },
+   {
+    "ticker": "0700.HK",
+    "date": "2026-12-18",
+    "close": 341.0,
+    "actual_close": 349.399994,
+    "y": 0.024335,
+    "naive": 0.0,
+    "price": -0.002648,
+    "sentiment": -0.003504,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "9988.HK",
+    "date": "2026-12-18",
+    "close": 81.449997,
+    "actual_close": 84.449997,
+    "y": 0.03617,
+    "naive": 0.0,
+    "price": -0.001997,
+    "sentiment": -0.003129,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "3690.HK",
+    "date": "2026-12-18",
+    "close": 67.349998,
+    "actual_close": 69.25,
+    "y": 0.02782,
+    "naive": 0.0,
+    "price": 0.000972,
+    "sentiment": -0.003153,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "1810.HK",
+    "date": "2026-12-18",
+    "close": 24.219999,
+    "actual_close": 24.700001,
+    "y": 0.019625,
+    "naive": 0.0,
+    "price": -0.003558,
+    "sentiment": -0.007516,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "0005.HK",
+    "date": "2026-12-18",
+    "close": 118.800003,
+    "actual_close": 119.599998,
+    "y": 0.006711,
+    "naive": 0.0,
+    "price": -0.001589,
+    "sentiment": -0.003691,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "005930.KS",
+    "date": "2026-12-18",
+    "close": 178100.0,
+    "actual_close": 185600.0,
+    "y": 0.041249,
+    "naive": 0.0,
+    "price": -0.00516,
+    "sentiment": -0.006723,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "000660.KS",
+    "date": "2026-12-18",
+    "close": 1225000.0,
+    "actual_close": 1247000.0,
+    "y": 0.0178,
+    "naive": 0.0,
+    "price": -0.007773,
+    "sentiment": -0.008794,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "035420.KS",
+    "date": "2026-12-18",
+    "close": 150900.0,
+    "actual_close": 156600.0,
+    "y": 0.037077,
+    "naive": 0.0,
+    "price": -0.001667,
+    "sentiment": -0.004782,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "035720.KS",
+    "date": "2026-12-18",
+    "close": 29250.0,
+    "actual_close": 30350.0,
+    "y": 0.036917,
+    "naive": 0.0,
+    "price": -0.002169,
+    "sentiment": -0.005518,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "005380.KS",
+    "date": "2026-12-18",
+    "close": 272500.0,
+    "actual_close": 314000.0,
+    "y": 0.141754,
+    "naive": 0.0,
+    "price": -0.005251,
+    "sentiment": -0.008013,
+    "n_sent_train": 10
+   },
+   {
+    "ticker": "0700.HK",
+    "date": "2026-12-21",
+    "close": 349.399994,
+    "actual_close": 344.600006,
+    "y": -0.013833,
+    "naive": 0.0,
+    "price": -0.003421,
+    "sentiment": 0.08,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "9988.HK",
+    "date": "2026-12-21",
+    "close": 84.449997,
+    "actual_close": 81.5,
+    "y": -0.035557,
+    "naive": 0.0,
+    "price": -0.003113,
+    "sentiment": -0.002744,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "3690.HK",
+    "date": "2026-12-21",
+    "close": 69.25,
+    "actual_close": 68.349998,
+    "y": -0.013082,
+    "naive": 0.0,
+    "price": -0.000465,
+    "sentiment": 0.002352,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "1810.HK",
+    "date": "2026-12-21",
+    "close": 24.700001,
+    "actual_close": 24.459999,
+    "y": -0.009764,
+    "naive": 0.0,
+    "price": -0.001518,
+    "sentiment": -0.003963,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "0005.HK",
+    "date": "2026-12-21",
+    "close": 119.599998,
+    "actual_close": 120.900002,
+    "y": 0.010811,
+    "naive": 0.0,
+    "price": -0.001093,
+    "sentiment": 0.055798,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "005930.KS",
+    "date": "2026-12-21",
+    "close": 185600.0,
+    "actual_close": 178900.0,
+    "y": -0.036767,
+    "naive": 0.0,
+    "price": -0.007881,
+    "sentiment": 0.050164,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "000660.KS",
+    "date": "2026-12-21",
+    "close": 1247000.0,
+    "actual_close": 1182000.0,
+    "y": -0.053533,
+    "naive": 0.0,
+    "price": -0.006234,
+    "sentiment": 0.022282,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "035420.KS",
+    "date": "2026-12-21",
+    "close": 156600.0,
+    "actual_close": 155800.0,
+    "y": -0.005122,
+    "naive": 0.0,
+    "price": -0.002289,
+    "sentiment": 0.006547,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "035720.KS",
+    "date": "2026-12-21",
+    "close": 30350.0,
+    "actual_close": 30400.0,
+    "y": 0.001646,
+    "naive": 0.0,
+    "price": -0.000248,
+    "sentiment": 0.009299,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "005380.KS",
+    "date": "2026-12-21",
+    "close": 314000.0,
+    "actual_close": 316000.0,
+    "y": 0.006349,
+    "naive": 0.0,
+    "price": -0.016171,
+    "sentiment": 0.012581,
+    "n_sent_train": 20
+   },
+   {
+    "ticker": "0700.HK",
+    "date": "2026-12-22",
+    "close": 344.600006,
+    "actual_close": 360.600006,
+    "y": 0.045385,
+    "naive": 0.0,
+    "price": -0.002959,
+    "sentiment": -0.00307,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "9988.HK",
+    "date": "2026-12-22",
+    "close": 81.5,
+    "actual_close": 83.849998,
+    "y": 0.028426,
+    "naive": 0.0,
+    "price": -0.001461,
+    "sentiment": -0.001906,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "3690.HK",
+    "date": "2026-12-22",
+    "close": 68.349998,
+    "actual_close": 70.949997,
+    "y": 0.037334,
+    "naive": 0.0,
+    "price": -0.00057,
+    "sentiment": -0.000708,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "1810.HK",
+    "date": "2026-12-22",
+    "close": 24.459999,
+    "actual_close": 24.700001,
+    "y": 0.009764,
+    "naive": 0.0,
+    "price": -0.000755,
+    "sentiment": -0.000657,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "0005.HK",
+    "date": "2026-12-22",
+    "close": 120.900002,
+    "actual_close": 123.0,
+    "y": 0.017221,
+    "naive": 0.0,
+    "price": -0.003085,
+    "sentiment": -0.005149,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "005930.KS",
+    "date": "2026-12-22",
+    "close": 178900.0,
+    "actual_close": 180800.0,
+    "y": 0.010564,
+    "naive": 0.0,
+    "price": -0.006019,
+    "sentiment": -0.00718,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "000660.KS",
+    "date": "2026-12-22",
+    "close": 1182000.0,
+    "actual_close": 1177000.0,
+    "y": -0.004239,
+    "naive": 0.0,
+    "price": -0.004044,
+    "sentiment": -0.003734,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "035420.KS",
+    "date": "2026-12-22",
+    "close": 155800.0,
+    "actual_close": 156800.0,
+    "y": 0.006398,
+    "naive": 0.0,
+    "price": -0.002921,
+    "sentiment": -0.002153,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "035720.KS",
+    "date": "2026-12-22",
+    "close": 30400.0,
+    "actual_close": 30700.0,
+    "y": 0.00982,
+    "naive": 0.0,
+    "price": -0.001227,
+    "sentiment": -0.000602,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "005380.KS",
+    "date": "2026-12-22",
+    "close": 316000.0,
+    "actual_close": 316500.0,
+    "y": 0.001581,
+    "naive": 0.0,
+    "price": -0.016506,
+    "sentiment": -0.016383,
+    "n_sent_train": 30
+   },
+   {
+    "ticker": "0700.HK",
+    "date": "2026-12-23",
+    "close": 360.600006,
+    "actual_close": 358.799988,
+    "y": -0.005004,
+    "naive": 0.0,
+    "price": -0.008478,
+    "sentiment": -0.006065,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "9988.HK",
+    "date": "2026-12-23",
+    "close": 83.849998,
+    "actual_close": 83.650002,
+    "y": -0.002388,
+    "naive": 0.0,
+    "price": -0.005,
+    "sentiment": -0.002477,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "3690.HK",
+    "date": "2026-12-23",
+    "close": 70.949997,
+    "actual_close": 71.400002,
+    "y": 0.006323,
+    "naive": 0.0,
+    "price": -0.005615,
+    "sentiment": -0.00616,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "1810.HK",
+    "date": "2026-12-23",
+    "close": 24.700001,
+    "actual_close": 25.219999,
+    "y": 0.020834,
+    "naive": 0.0,
+    "price": -0.003285,
+    "sentiment": -0.003025,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "0005.HK",
+    "date": "2026-12-23",
+    "close": 123.0,
+    "actual_close": 123.5,
+    "y": 0.004057,
+    "naive": 0.0,
+    "price": -0.006826,
+    "sentiment": -0.006288,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "005930.KS",
+    "date": "2026-12-23",
+    "close": 180800.0,
+    "actual_close": 183700.0,
+    "y": 0.015913,
+    "naive": 0.0,
+    "price": -0.005983,
+    "sentiment": -0.006797,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "000660.KS",
+    "date": "2026-12-23",
+    "close": 1177000.0,
+    "actual_close": 1178000.0,
+    "y": 0.000849,
+    "naive": 0.0,
+    "price": -0.002223,
+    "sentiment": -0.004925,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "035420.KS",
+    "date": "2026-12-23",
+    "close": 156800.0,
+    "actual_close": 158500.0,
+    "y": 0.010783,
+    "naive": 0.0,
+    "price": -0.00718,
+    "sentiment": -0.007103,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "035720.KS",
+    "date": "2026-12-23",
+    "close": 30700.0,
+    "actual_close": 30900.0,
+    "y": 0.006494,
+    "naive": 0.0,
+    "price": -0.005865,
+    "sentiment": -0.00596,
+    "n_sent_train": 40
+   },
+   {
+    "ticker": "005380.KS",
+    "date": "2026-12-23",
+    "close": 316500.0,
+    "actual_close": 326500.0,
+    "y": 0.031107,
+    "naive": 0.0,
+    "price": -0.016635,
+    "sentiment": -0.013981,
+    "n_sent_train": 40
+   }
+  ],
+  "chosen": "price"
+ },
+ "news": [
+  {
+   "ticker": "0700.HK",
+   "title": "GMT EIGHT - Latest - UOB Kay Hian: Cuts Tencent target price to HK$500, AI-related costs weigh on profitability",
+   "url": "https://www.gmt8press.com/flash/detail/1616917",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — UOB Kay Hian keeps its Buy rating, but cuts its target price to HK$500 as AI costs and higher spending pressure profitability and cash flow.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump | South China Morning Post",
+   "url": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
+   "published": "2026-12-24T04:00:38.000Z",
+   "summary": "Bearish — despite leading Hong Kong buy-backs with HK$32.4 billion, Tencent is repurchasing shares amid a market rout and falling share prices.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Tencent Holdings (00700.HK) falls over 3%, stock price down over 10% cumulatively in the past six days, Q3 report to be disclosed next week.",
+   "url": "https://gmt8press.com/flash/detail/1607006",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Tencent fell over 3% and is down more than 10% across six consecutive sessions ahead of its Q3 results next week.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Tencent Holdings (00700.HK) falls over 3% again, Q3 results to be released tomorrow, accelerated AI investment may drag on profitability.",
+   "url": "https://gmteight.com/flash/detail/1611842",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Tencent shares fell nearly 3% ahead of Q3 results, with accelerated AI investment raising concerns about profitability.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "GMT EIGHT - Latest - UBS: Cuts Tencent target price to HK$660, AI progress impressive but earnings need time to catch up",
+   "url": "https://www.gmt8press.com/flash/detail/1619018",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — UBS cut its target price to HK$660 and lowered earnings forecasts as core growth slows, despite impressive AI progress.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "GMT EIGHT - Latest - Morgan Stanley: Cuts Tencent's Hong Kong stock target price, maintains overweight rating.",
+   "url": "https://gmteight.com/flash/detail/1616183",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — Morgan Stanley maintains an Overweight rating but cuts its target price to HK$480 as higher AI spending and weak consumption pressure near-term earnings.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "0700.HK: Tencent highlights Hy4.1... - OpenBell AI",
+   "url": "https://news.openbell.live/news/0700-hk-tencent-highlights-hy41-flashs-office-task-benchmark-results-2026-12-26",
+   "published": "2026-12-26T13:12:59.000Z",
+   "summary": "Neutral — Hy4.1 Flash is a product and developer-ecosystem update, and coverage does not establish that it caused Tencent shares to rise.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0700.HK",
+   "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal By Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+   "published": "2026-12-23T00:00:00.000Z",
+   "summary": "Bullish — Tencent shares rose 4.4% after reports it may join a multibillion-dollar order for Intel AI chips, though no firm orders have been placed.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "Alibaba says to partner with Apple on AI features, sending shares surging | DD News",
+   "url": "https://ddnews.gov.in/en/alibaba-says-to-partner-with-apple-on-ai-features-sending-shares-surging/",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Alibaba shares surged after its chairman said Apple chose the company to power AI features on iPhones sold in China.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Alibaba-W (09988.HK) Falls Over 5%, Share Price Hits New Low Since Late January Last Year; US Reportedly Plans to Tighten Chip Controls",
+   "url": "https://gmteight.com/flash/detail/1611829",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Alibaba shares fell over 5% to HK$85.1, their lowest level since late January last year.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "GMT EIGHT - Latest - Citi cuts Alibaba price target after company forecasts slower cloud revenue growth next year",
+   "url": "https://gmteight.com/flash/detail/1618575",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Citi cut Alibaba’s price targets after the company forecast slower cloud revenue growth next year.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong stock market movement | Hang Seng Tech Index hits lowest since September 2024; Alibaba-W (09988.HK) falls over 5%, Tencent (00700.HK) drops over 3%",
+   "url": "https://www.gmt8press.com/flash/detail/1568234",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Alibaba-W fell 5.3% as Hong Kong internet stocks sold off and the Hang Seng Tech Index hit its lowest level since September 2024.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Alibaba-W (09988.HK) rose nearly 4% in early trading; Cook confirms Apple Intelligence to integrate with Alibaba's Qwen large model.",
+   "url": "https://gmteight.com/flash/detail/1559153",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Alibaba shares rose 3.10% in early trading after Tim Cook confirmed Apple Intelligence would integrate Alibaba’s Qwen model.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
+   "published": "2026-12-23T07:02:22.000Z",
+   "summary": "Bullish — Alibaba shares rose 2.6% after reports it may buy Intel AI chips, though no firm orders have been placed.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "Why is Alibaba stock rallying today? By Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-alibaba-stock-rallying-today-93CH-5102039",
+   "published": "2026-12-23T00:00:00.000Z",
+   "summary": "Bullish — Alibaba shares rose on reports of a potential large purchase of Intel AI chips and reduced concern that US restrictions on AI chip sales to China will pass unchanged.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "9988.HK",
+   "title": "GMT EIGHT - Latest - JPMorgan: Alibaba Cloud's profit will surpass AI spending for the first time; maintains \"Overweight\" rating on Alibaba-W (09988.HK) with a target price of HK$195",
+   "url": "https://gmteight.com/flash/detail/1555122",
+   "published": "2026-12-25T00:00:00.000Z",
+   "summary": "Bullish — JPMorgan maintains an “Overweight” rating, expecting Alibaba Cloud profits to exceed AI development losses, though it cut its HK$ target price to HK$195.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - CLSA: Maintains Meituan-W \"Outperform\" rating, target price HK$115",
+   "url": "https://gmteight.com/flash/detail/1633859",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — CLSA maintained its Outperform rating and HK$115 target after Meituan beat Q3 expectations, with improving delivery economics anticipated.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Meituan-W (03690.HK) rises nearly 5%; company proposes to issue RMB senior notes; Citi expects Q3 results to be broadly in line with market expectations.",
+   "url": "https://gmteight.com/flash/detail/1573888",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Meituan shares rose 3.91% to HK$74.45, while the company proposed issuing RMB senior notes.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - UBS: Maintains \"Buy\" rating on Meituan-W (03690.HK); changes in the in-store competition environment are positive",
+   "url": "https://gmteight.com/flash/detail/1622256",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — UBS maintains a Buy rating, citing a more favorable in-store competitive environment as Douyin Local Life prioritizes profitability.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - Citi: Meituan-W (03690.HK) Q3 results expected to be broadly in line with expectations; maintains \"Buy\" rating and HK$120 target price",
+   "url": "https://gmteight.com/flash/detail/1573753",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Citi expects Meituan’s Q3 results to broadly meet expectations and maintains its Buy rating and HK$120 target price.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "Weekly Recap | MEITUAN +3.03%, consensus target above spot | Longbridge",
+   "url": "https://longbridge.com/en/news/309771430",
+   "published": "2026-12-26T05:39:33.000Z",
+   "summary": "Bullish — Meituan rose 3.03% to HK$71.35, while UBS noted improving unit economics and more rational competition.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - Meituan (03690.HK) plans to issue 5-year and 10-year RMB bonds, with initial price guidance in the 2.90% area and 3.60% area.",
+   "url": "https://www.gmt8press.com/flash/detail/1575799",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — The planned RMB bond issuance provides funding but, without details on its use or terms, offers no clear signal for Meituan shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - Meituan-W (03690.HK): Proposed Issuance of RMB Senior Notes",
+   "url": "https://www.gmt8press.com/flash/detail/1573334",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — Meituan proposes an international offering of RMB senior notes, but the notice gives no details on terms or likely share-price impact.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "3690.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | Meituan-W (03690.HK) rises nearly 7% intraday as food delivery and instant retail competition shifts toward operational efficiency, with the company's profitability continuing to recover.",
+   "url": "https://gmteight.com/flash/detail/1555456",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Meituan shares rose nearly 7% intraday as investors responded to recovering profitability and a shift toward efficiency-focused competition.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - Xiaomi's Hong Kong shares once rose over 8%; Citi says results are in line with expectations and smartphone business gross margin is expected to be stable.",
+   "url": "https://www.gmt8press.com/flash/detail/1626304",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Xiaomi shares rose nearly 8.2% after Citi said earnings met expectations and smartphone margins should remain stable.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - Daiwa: Raises Xiaomi Group-W (01810.HK) target price to HK$35, anticipating improvement in smartphone business.",
+   "url": "https://www.gmt8press.com/flash/detail/1589173",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Daiwa raised its target price to HK$35, citing expected smartphone premiumization and margin improvement.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - HK Stock Movement | Xiaomi Group-W (01810.HK) Surges Over 6% in Early Trading; Xiaomi Pengcheng Sees Over 70,000 Locked Orders in First Month Since Launch",
+   "url": "https://www.gmt8press.com/flash/detail/1547962",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Xiaomi shares rose 6% in early trading, while its Pengcheng model reportedly received over 70,000 locked orders in its first month.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - UOB Kay Hian: Raises Xiaomi Group-W (01810) target price to HK$27.6; Pengcheng locked orders exceed 70,000 units",
+   "url": "https://www.gmt8press.com/flash/detail/1551568",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — UOB Kay Hian raised its target price to HK$27.6 after Pengcheng orders topped 70,000, though it kept a Hold rating.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "Xiaomi boosts stake in EV battery maker CALB following Sunwoda deal - CnEVPost",
+   "url": "https://cnevpost.com/2026/12/24/xiaomi-boosts-stake-calb/",
+   "published": "2026-12-24T06:13:00.000Z",
+   "summary": "Bullish — Xiaomi’s increased CALB stake strengthens its battery supply-chain ties and supports its EV ambitions.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "Weekly Recap | XIAOMI-W +2.35%, consensus target sits above… | Longbridge",
+   "url": "https://longbridge.com/en/news/309782268",
+   "published": "2026-12-26T08:15:11.000Z",
+   "summary": "Bullish — Xiaomi rose 2.35% for the week, and 31 institutions maintain a consensus buy rating with an average target above the current price.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - Xiaomi Group-W (01810.HK) announced a share repurchase plan of HK$20 billion in the market.",
+   "url": "https://gmteight.com/flash/detail/1383443",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — Xiaomi’s HK$20 billion buyback may support shares, but the announcement alone doesn’t establish its broader financial impact.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "1810.HK",
+   "title": "GMT EIGHT - Latest - S&P: Affirms Xiaomi Group's (01810.HK) \"BBB\" long-term issuer credit rating; outlook revised to \"stable\"",
+   "url": "https://gmteight.com/flash/detail/1660865",
+   "published": "2026-12-26T00:00:00.000Z",
+   "summary": "Neutral — S&P affirmed Xiaomi’s BBB rating but revised its outlook from positive to stable.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "GMT EIGHT - Latest - HSBC Holdings' third-quarter profit slightly below estimates; announces share buyback of up to $1 billion",
+   "url": "https://gmteight.com/flash/detail/1576039",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — profit slightly missed estimates, though HSBC announced a buyback of up to $1 billion.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "GMT EIGHT - Latest - Hong Kong Stock Movement | HSBC Holdings (00005.HK) falls over 3%; Morgan Stanley says rising deposit competition will pressure net interest margin, pullback makes short-term valuation more attractive.",
+   "url": "https://gmteight.com/flash/detail/1587046",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — HSBC fell 3.1% as Morgan Stanley warned that deposit competition could squeeze net interest margins.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "HSBC to combine Hong Kong asset management businesses - About HSBC | HSBC Hong Kong",
+   "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-to-combine-hong-kong-asset-management-businesses",
+   "published": "2026-12-21T00:00:00.000Z",
+   "summary": "Neutral — combining the asset-management businesses could broaden HSBC’s investment offerings, but the announcement alone doesn’t establish a material effect on HSBC shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "HSBC proposes combined Hong Kong asset management businesses | HSBC news | HSBC Holdings plc",
+   "url": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-proposes-combined-hong-kong-asset-management-businesses",
+   "published": "2026-12-21T00:00:00.000Z",
+   "summary": "Neutral — the proposed Hong Kong asset-management combination could support growth, but the announcement alone does not establish a material impact on HSBC shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "GMT EIGHT - Latest - UBS: HSBC Holdings (00005.HK) Q3 Pre-Provision Profit Below Expectations; Maintains \"Neutral\" Rating",
+   "url": "https://gmteight.com/flash/detail/1576462",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Neutral — UBS says HSBC’s Q3 pre-provision profit fell short of expectations and maintains its Neutral rating.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration | live",
+   "url": "https://live.euronext.com/en/financial-news/hsbc-absorb-hang-seng-investment-arm-first-major-post-buyout-integration",
+   "published": "2026-12-21T11:40:14.000Z",
+   "summary": "Neutral — the integration may reduce costs, but the report gives no estimate of its impact on HSBC’s shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "GMT EIGHT - Latest - Goldman Sachs: Cuts HSBC Holdings (00005.HK) target price to HK$188, maintains \"Buy\" rating; deposit competition in focus",
+   "url": "https://gmteight.com/flash/detail/1578753",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Goldman Sachs maintains a “Buy” rating, though it trimmed its target price to HK$188 amid deposit competition concerns.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "0005.HK",
+   "title": "GMT EIGHT - Latest - Goldman Sachs: Adjusts HSBC Holdings (00005.HK) target price to HK$192, maintains \"Buy\" rating, expects slower growth in non-banking net interest income in the third quarter.",
+   "url": "https://www.gmt8press.com/flash/detail/1550885",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Goldman Sachs maintains its Buy rating and expects HSBC’s third-quarter core pre-tax profit to exceed market expectations, despite slower non-banking net interest income growth.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "GMT EIGHT - Latest - Morgan Stanley maintains the overweight rating for SK Hynix and Samsung Electronics.",
+   "url": "https://gmteight.com/flash/detail/1504319",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Morgan Stanley maintains an overweight rating and sets a 381,000-won target, citing AI-driven demand, though it expects the storage cycle to enter its later stages by Q4 2026.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "Samsung Electronics maps out semiconductor strategy for next year, targeting HBM leadership and foundry turnaround - The Herald Business",
+   "url": "https://biz.heraldcorp.com/article/10977970",
+   "published": "2026-12-23T00:00:00.000Z",
+   "summary": "Bullish — planned HBM4 expansion and a foundry ramp-up could strengthen Samsung’s growth prospects, though execution remains uncertain.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "Samsung earnings outlook dims as analysts weigh chip stockpiling - CHOSUNBIZ",
+   "url": "https://biz.chosun.com/en/en-it/2026/12/23/WXIDPFX2NRBFZB5BACJRN237HE/",
+   "published": "2026-12-23T06:18:24.000Z",
+   "summary": "Bearish — falling fourth-quarter profit forecasts point to weaker near-term earnings, although some analysts attribute shipment cuts to inventory management ahead of an expected supply shortage.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "GMT EIGHT - Latest -",
+   "url": "https://gmt8press.com/flash/detail/1553359",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Samsung shares fell for a fifth straight session amid investor doubts about the sustainability of chip-sector earnings.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "Samsung Q4 Operating Profit Forecast Cut by 7.5 Trillion Won: Share Drop a Buying Opportunity - First-Class Business Newspaper Financial News",
+   "url": "https://en.fnnews.com/news/202612220830164243",
+   "published": "2026-12-21T23:33:24.000Z",
+   "summary": "Bullish — an analyst sees the share-price decline as a buying opportunity, maintaining a Buy rating and 300,000-won target despite a lower Q4 profit forecast.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "Why Samsung and SK hynix Stocks Are Falling: KOSPI and US Export Controls",
+   "url": "https://www.vlsi.kr/en/samsung-sk-hynix-stock-falling-kospi-export-controls-en/",
+   "published": "2026-12-22T17:02:12.000Z",
+   "summary": "Bearish — Samsung Electronics fell 3.61% as investors reacted to the US export-controls bill and a broader KOSPI decline.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "SamsungElectronics: Low Probability of Memory Supply Glut—IBK - EDAILY",
+   "url": "https://en.edaily.co.kr/news/eda202612235116/",
+   "published": "2026-12-22T23:39:14.000Z",
+   "summary": "Bullish — IBK maintained its Buy rating and 350,000-won target, saying AI-driven memory demand should outpace supply despite concerns about data-center growth.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005930.KS",
+   "title": "GMT EIGHT - Latest - Goldman Sachs: It is expected that the tight storage supply will continue until 2028, raising target prices for SK Hynix and Samsung Electronics.",
+   "url": "https://gmteight.com/flash/detail/1393177",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — Goldman Sachs expects tight memory supply through 2028, supporting profitability and raising Samsung Electronics’ target price.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies By Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "published": "2026-12-26T00:00:00.000Z",
+   "summary": "Neutral — HBM4E production strengthens SK hynix’s position, but the report gives no customer shipment timeline or expected sales impact.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK Hynix says it will invest $10 billion in AI, semiconductors By Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+   "published": "2026-12-23T22:49:54.000Z",
+   "summary": "Neutral — The $10 billion AI investment signals growth ambitions, but SK Hynix disclosed no specific targets or expected returns.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK hynix Starts World's First HBM4E Output, 8-Layer First - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first",
+   "published": "2026-12-27T08:24:47.000Z",
+   "summary": "Bullish — Early HBM4E mass production could help SK hynix secure major customer orders and reinforce its lead in high-bandwidth memory.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+   "published": "2026-12-27T01:09:50.000Z",
+   "summary": "Bullish — Early HBM4E production could strengthen SK hynix’s position with AI-chip customers amid intensifying Samsung competition.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK Hynix To Invest $10 Bln In AI, Semiconductor Fund",
+   "url": "https://www.rttnews.com/3725380/sk-hynix-to-invest-10-bln-in-ai-semiconductor-fund.aspx",
+   "published": "2026-12-24T06:28:41.000Z",
+   "summary": "Bullish — SK hynix plans to invest $10 billion in an AI and semiconductor fund, positioning it to benefit from long-term industry growth.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "GMT EIGHT - Latest - U.S. Stocks in Motion | Memory chip stocks broadly rise; SK Hynix (SKHY.US) surges nearly 10% after earnings.",
+   "url": "https://gmt8press.com/flash/detail/1579871",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bullish — SK hynix shares surged nearly 10% after record quarterly revenue and operating profit beat expectations.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "Why is SK Hynix stock dropping today? By Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-dropping-today-93CH-5099496",
+   "published": "2026-12-22T05:06:54.000Z",
+   "summary": "Bearish — U.S. export-control legislation and reports of Chinese buyers seeking to cut or renegotiate chip orders weighed on SK hynix shares.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "000660.KS",
+   "title": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262360002-skhynix-skhy-ai-semiconductors-kospi-tradingkey",
+   "published": "2026-12-24T02:15:47.000Z",
+   "summary": "Bullish — SK Hynix shares rose over 2% after it announced a $10 billion investment in AI, semiconductors, and data centers.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "Naver and Kakao Stocks Fall as AI Assistants Threaten Ad Revenue",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/21/PR44MIYPKBGBDOUWCJTC3YFWUQ/",
+   "published": "2026-12-20T15:36:27.000Z",
+   "summary": "Bearish — NAVER shares fell 5.45% over four days amid concerns that AI assistants could cannibalize existing ad revenue.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "NAVER Cloud Doubles Down on AI Factory and Defense AX - MK",
+   "url": "https://www.mk.co.kr/en/it/12242482",
+   "published": "2026-12-24T08:32:53.000Z",
+   "summary": "Neutral — NAVER Cloud is shifting toward AI infrastructure and defense AI, but the article doesn’t establish how the change will affect NAVER’s shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "[장중수급포착] NAVER, 외국인 5일 연속 순매수행진... 주가 +2.30%",
+   "url": "https://ir.newspim.com/news/view/20261224000368",
+   "published": "2026-12-24T01:15:00.000Z",
+   "summary": "Bullish — NAVER was up 2.30% as foreign investors logged a fifth consecutive day of net buying.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "S&P, 네이버 수익성 전망 낮춰…12조 부채 반영에 등급 하향 근접-인베스트조선",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880215.html",
+   "published": "2026-12-18T00:00:00.000Z",
+   "summary": "Bearish — S&P cut its 2028 margin forecast and raised leverage to 1.4x, close to the 1.5x downgrade threshold, citing AI investment and weaker core-business profitability.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "NAVER Earns AA Fair Trade Compliance Grade for Third Straight Year - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/23/naver-earns-aa-fair-trade-compliance-grade-for-third",
+   "published": "2026-12-23T02:04:14.000Z",
+   "summary": "Neutral — NAVER’s third consecutive AA fair-trade compliance grade is a positive governance signal, but the report gives no direct outlook on earnings or shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "LS증권 \"네이버, 하반기 마진 부담 가중...목표가 29만3000원 하향\" - 서플",
+   "url": "https://supple.kr/news/cmxwx0mpz1zscztcel3y4h01v",
+   "published": "2026-12-21T06:50:01.000Z",
+   "summary": "Bearish — LS증권은 하반기 투자·운영비로 마진 부담이 커질 것으로 보고 목표주가를 29만3000원으로 낮췄습니다.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "NH투자證 \"네이버, 3분기 수익성 둔화 불가피…연내 핵심 고객사 계약 주목\" - 서플",
+   "url": "https://supple.kr/news/cmxwwnspy1z5xztcek7zjq2bm",
+   "published": "2026-12-21T06:40:02.000Z",
+   "summary": "Bullish — NH Investment & Securities maintained its Buy rating and ₩320,000 target, citing expected AI data-center contracts, despite near-term profit pressure.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035420.KS",
+   "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
+   "url": "https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears",
+   "published": "2026-12-19T04:45:51.000Z",
+   "summary": "Bearish — NAVER shares fell over 7% amid concerns its AI assistant could reduce search activity and advertising revenue.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "Kakao Mobility steps away from 'Agri-Slala' crisis… 10 billion won investment: stop-loss selling? - MoneyToday",
+   "url": "https://www.mt.co.kr/en/tech/2026/12/27/2026122714542891849",
+   "published": "2026-12-27T07:00:33.000Z",
+   "summary": "Bearish — Kakao Mobility is ending its Daedong scooter service, and recovery of its ₩10 billion investment is uncertain.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "Naver and Kakao Stocks Fall as AI Assistants Threaten Ad Revenue",
+   "url": "https://www.chosun.com/english/industry-en/2026/12/21/PR44MIYPKBGBDOUWCJTC3YFWUQ/",
+   "published": "2026-12-20T15:36:27.000Z",
+   "summary": "Bearish — Kakao shares fell 8.16% after its AI assistant launch, amid concerns that assistants could cannibalize existing advertising revenue.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "Kakao Consolidates Webtoon, Web Novel Business Under Japan's Piccoma - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/23/kakao-consolidates-webtoon-web-novel-business-under-japans",
+   "published": "2026-12-23T01:12:50.000Z",
+   "summary": "Neutral — Kakao is consolidating its story business under Piccoma, but the article provides no clear impact on overall earnings or valuation.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "카카오 주가 3만원선 회복…자사주 소각에도 인적분할 연기 ‘발목’ - 한국공정일보",
+   "url": "http://www.kjcnews.co.kr/news/articleView.html?idxno=943922",
+   "published": "2026-12-21T08:13:52.000Z",
+   "summary": "Neutral — shares rebounded above ₩30,000, but delayed restructuring and doubts about AI profitability weigh on the outlook.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "South Korea’s Kakao Pay partners with Coinbase on won-backed stablecoin initiative By Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
+   "published": "2026-12-21T04:47:38.000Z",
+   "summary": "Neutral — The proposed stablecoin partnership could create new opportunities, but no launch timeline or financial impact has been disclosed.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "몸값 높일 카드라더니 주가만 하락…정신아의 카카오 인적분할 난항 : 네이트 뉴스",
+   "url": "https://news.nate.com/view/20261224n26162",
+   "published": "2026-12-24T00:00:00.000Z",
+   "summary": "Bearish — 인적분할 지연과 이해관계자 반발에 더해, 분할 후 지주사 할인과 AI 사업 성과에 대한 우려가 주가를 압박하고 있습니다.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "Nextrade Expands Tradable Stocks to 630 in Q1, Adding Kakao and 89 Others - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/24/nextrade-expands-tradable-stocks-to-630-in-q1-adding-kakao",
+   "published": "2026-12-24T05:53:55.000Z",
+   "summary": "Bullish — Kakao’s addition to Nextrade’s tradable-stock list could improve access to trading, though the article gives no evidence of a direct impact on its share price.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "035720.KS",
+   "title": "Kakao shares fall below 30,000 won despite W150b buyback - The Herald Business",
+   "url": "https://biz.heraldcorp.com/article/10974208",
+   "published": "2026-12-20T06:41:00.000Z",
+   "summary": "Bearish — Shares fell below 30,000 won despite a 150 billion won buyback, as investor concerns over Kakao’s AI business and delayed spinoff persist.",
+   "score": -1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "Hyundai Hybrids Accelerate, Targeting 9% Operating Margin by 2030 - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/27/hyundai-hybrids-accelerate-targeting-9-percent-operating",
+   "published": "2026-12-27T08:42:08.000Z",
+   "summary": "Bullish — rising hybrid sales and cost-cutting plans support Hyundai’s higher operating-margin target, though tariffs and geopolitical uncertainty remain risks.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "This Week's Bull: Hyundai Motor Shares Jump 20% on Robotics Hopes - MK",
+   "url": "https://www.mk.co.kr/en/stock/12242782",
+   "published": "2026-12-25T04:26:12.000Z",
+   "summary": "Bullish — Hyundai Motor shares rose nearly 20% in four trading days as investors welcomed its robotics and autonomous-driving prospects.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "Hyundai Motor Group Shares Rally on Hopes for Robotics and Autonomous Driving ... Hyundai AutoEver Up 7% [Stock Now] - First-Class Business Newspaper Financial News",
+   "url": "https://en.fnnews.com/news/202612240930556354",
+   "published": "2026-12-24T00:50:07.000Z",
+   "summary": "Bullish — Hyundai Motor shares rose 5.85% amid optimism about the group’s robotics and autonomous-driving businesses ahead of CES 2027.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "Hyundai Motor Jumps 5%, AutoEver 10% on Atlas-Robotaxi Video - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/24/hyundai-motor-jumps-5-percent-autoever-10-percent-on-atlas",
+   "published": "2026-12-24T01:50:01.000Z",
+   "summary": "Bullish — Hyundai Motor rose 5.06% after a group video highlighted its Atlas robotics and driverless robotaxi ambitions.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "“Hit 780,000 Won, Then Slid to 310,000 Won”... Hyundai Motor Company: Could Its Robotics Business Become a New Growth Engine? - MK",
+   "url": "https://www.mk.co.kr/en/stock/12241914",
+   "published": "2026-12-23T23:32:52.000Z",
+   "summary": "Neutral — robotics and autonomous-driving optimism may support a rebound, but tariff costs and weaker auto-business profitability have weighed heavily on the shares.",
+   "score": 0.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "Hyundai Motor Company Shares Soar 15% in One Day ... Why, Despite Falling Auto Parts Exports? - First-Class Business Newspaper Financial News",
+   "url": "https://en.fnnews.com/news/202612220848537763",
+   "published": "2026-12-21T23:55:12.000Z",
+   "summary": "Bullish — expectations for humanoid-robot commercialization helped Hyundai Motor shares surge 15.2% in one day, despite weakness in auto-parts exports.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "HyundaiMotor Stock Price Soars 20%… Will an “Atlas Rally” That Delights Retail Investors Happen? - EDAILY",
+   "url": "https://en.edaily.co.kr/news/eda202612225571/",
+   "published": "2026-12-22T07:58:59.000Z",
+   "summary": "Bullish — Hyundai Motor shares surged nearly 20% in three trading days on optimism about Atlas robots and expansion of its purpose-built vehicle business.",
+   "score": 1.0,
+   "method": "exa-summary"
+  },
+  {
+   "ticker": "005380.KS",
+   "title": "GMT EIGHT - Latest -",
+   "url": "https://gmteight.com/flash/detail/1583834",
+   "published": "2026-12-27T00:00:00.000Z",
+   "summary": "Bearish — Nomura Securities cut its Hyundai Motor target price from 520,000 won to 370,000 won.",
+   "score": -1.0,
+   "method": "exa-summary"
+  }
+ ],
+ "sources": [
+  {
+   "exchange": "HK",
+   "source": "lihkg",
+   "via": "apify",
+   "posts": 1
+  },
+  {
+   "exchange": "HK",
+   "source": "telegram",
+   "via": "apify",
+   "posts": 8
+  },
+  {
+   "exchange": "HK",
+   "source": "telegram",
+   "via": "direct",
+   "posts": 48
+  },
+  {
+   "exchange": "KR",
+   "source": "naver",
+   "via": "apify",
+   "posts": 319
+  },
+  {
+   "exchange": "KR",
+   "source": "naver",
+   "via": "direct",
+   "posts": 10969
+  },
+  {
+   "exchange": "KR",
+   "source": "telegram",
+   "via": "apify",
+   "posts": 277
+  },
+  {
+   "exchange": "KR",
+   "source": "telegram",
+   "via": "direct",
+   "posts": 4
+  }
+ ]
+}
